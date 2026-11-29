@@ -11,7 +11,28 @@
   <rights>All rights reserved 2026, 楊竑昕</rights>
   <subtitle>楊竑昕的部落格</subtitle>
   <title>Hong Xin's Blog</title>
-  <updated>2026-11-08T10:26:20.793Z</updated>
+  <updated>2026-11-29T17:01:22.948Z</updated>
+  <entry>
+    <author>
+      <name>楊竑昕</name>
+    </author>
+    <category term="技術文章" scheme="https://blog.yang-hong-xin.com/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/"/>
+    <category term="AI" scheme="https://blog.yang-hong-xin.com/tags/AI/"/>
+    <category term="Claude Code" scheme="https://blog.yang-hong-xin.com/tags/Claude-Code/"/>
+    <category term="Antigravity" scheme="https://blog.yang-hong-xin.com/tags/Antigravity/"/>
+    <category term="AGENTS.md" scheme="https://blog.yang-hong-xin.com/tags/AGENTS-md/"/>
+    <category term="工作流程" scheme="https://blog.yang-hong-xin.com/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B/"/>
+    <id>https://blog.yang-hong-xin.com/single-source-of-truth-for-ai-agent-configs/</id>
+    <link href="https://blog.yang-hong-xin.com/single-source-of-truth-for-ai-agent-configs/"/>
+    <published>2026-11-29T17:00:00.000Z</published>
+    <summary>
+      <![CDATA[<p>只要你開始認真把 AI 代理（AI agent）當成日常工作夥伴，很快就會遇到一個很煩的問題：<strong>換一台電腦，或換一套 AI 工具，就要把自己的習慣從頭教一遍。</strong></p>
+<p>平常我在 Windows 桌機、WSL（Windows 裡的 Linux 環境）和 MacBook 三個環境之間切換，同時也會用 Claude Code、Google Antigravity，偶爾還會碰到 Codex 或 GitHub Copilot。剛開始每多開一個環境，我就把原本的規則檔複製一份貼過去；沒過幾個禮拜，三台電腦上的設定就各自長歪——改了這邊忘記改那邊，甚至在某台電腦上悄悄失效還完全沒發現。</p>
+<p>這篇整理我實際在 <strong>Windows、WSL、Mac 三個環境 × Claude Code、Antigravity 兩套工具</strong>跑通的解法：<strong>只維護一份正本，讓所有電腦與 AI 工具都讀同一份來源</strong>。不管你是靠雲端硬碟整理個人資料的一般 AI 使用者，還是每天管一堆專案的軟體工程師，都能直接取用裡面的結構。</p>]]>
+    </summary>
+    <title>多台電腦、多種 AI 工具怎麼共用同一份設定？我的單一事實來源（SSOT）架構</title>
+    <updated>2026-11-29T17:01:22.948Z</updated>
+  </entry>
   <entry>
     <author>
       <name>楊竑昕</name>
@@ -30,7 +51,7 @@
 <p>這篇整理我自己的算法和每年的固定動作。所有範例數字都是<strong>虛構</strong>的，稅率與扣除額用 115 年度（2027 年 5 月申報）的公告金額。</p>]]>
     </summary>
     <title>外商員工的 RSU/ESPP 在台灣怎麼報稅，以及每年 12 月的獲利收割</title>
-    <updated>2026-11-08T10:26:20.793Z</updated>
+    <updated>2026-11-29T17:01:22.947Z</updated>
   </entry>
   <entry>
     <author>
@@ -50,7 +71,7 @@
 <p>這件事本來很花時間，今年我用 AI 協助整理資料和驗證，文中會在適當的地方說明它幫了什麼。</p>]]>
     </summary>
     <title>11 月就把明年 5 月的所得稅算出來：提前精算的方法</title>
-    <updated>2026-11-08T10:26:20.793Z</updated>
+    <updated>2026-11-29T17:01:22.947Z</updated>
   </entry>
   <entry>
     <author>
@@ -82,7 +103,7 @@
 <p>其實啊，專案剛起步時，我們可以先從基礎的做起，例如這些被 check in 在各個知名 Git Repositories 中的文件</p>]]>
     </summary>
     <title>為你的開源專案加些文件 讓它看起來很專業吧</title>
-    <updated>2026-11-08T10:26:20.792Z</updated>
+    <updated>2026-11-29T17:01:22.946Z</updated>
   </entry>
   <entry>
     <author>
@@ -115,7 +136,7 @@
     <title>
       <![CDATA[Unite Your Angular Coding Style With Teammates By Visual Studio Code & ESLint & Prettier]]>
     </title>
-    <updated>2026-11-08T10:26:20.792Z</updated>
+    <updated>2026-11-29T17:01:22.946Z</updated>
   </entry>
   <entry>
     <author>
@@ -136,7 +157,7 @@
 </ul>]]>
     </summary>
     <title>Use Finite-state Machine to manage state</title>
-    <updated>2026-11-08T10:26:20.792Z</updated>
+    <updated>2026-11-29T17:01:22.946Z</updated>
   </entry>
   <entry>
     <author>
@@ -164,7 +185,7 @@
 <p>Maybe only need to takes 15 mins to set everything right.</p>]]>
     </summary>
     <title>Make your PowerShell fancy by Windows Terminal and Oh My Posh</title>
-    <updated>2026-11-08T10:26:20.791Z</updated>
+    <updated>2026-11-29T17:01:22.946Z</updated>
   </entry>
   <entry>
     <author>
@@ -182,7 +203,7 @@
 <p>那或許你可以試試這些開源（或免費）的繪圖軟體，有機會替你省下每個月 1000 元的 Adobe Illustrator 喔！</p>]]>
     </summary>
     <title>代替 Illustrator 的免費繪圖軟體</title>
-    <updated>2026-11-08T10:26:20.782Z</updated>
+    <updated>2026-11-29T17:01:22.938Z</updated>
   </entry>
   <entry>
     <author>
@@ -209,7 +230,7 @@
 <p>當安裝完成後，我們就能在右上角的工具欄看到鯨魚 🐳 icon</p>]]>
     </summary>
     <title>在 Mac 上 安裝 Docker for Mac</title>
-    <updated>2026-11-08T10:26:20.775Z</updated>
+    <updated>2026-11-29T17:01:22.931Z</updated>
   </entry>
   <entry>
     <author>
@@ -231,7 +252,7 @@
 <p>I will use <strong>PostgreSQL</strong> as an example in this article because it is my favorite database.</p>]]>
     </summary>
     <title>Expression Index in RDBMS</title>
-    <updated>2026-11-08T10:26:20.767Z</updated>
+    <updated>2026-11-29T17:01:22.925Z</updated>
   </entry>
   <entry>
     <author>
@@ -249,7 +270,7 @@
 <p>欸，不是，我們快速帶過相同用法的 operators ，然後聊聊有差異的地方，這樣總行了吧</p>]]>
     </summary>
     <title>從 Ruby 到 C# - operators</title>
-    <updated>2026-11-08T10:26:20.772Z</updated>
+    <updated>2026-11-29T17:01:22.929Z</updated>
   </entry>
   <entry>
     <author>
@@ -272,7 +293,7 @@
 </blockquote>]]>
     </summary>
     <title>從 Ruby 到 C#</title>
-    <updated>2026-11-08T10:26:20.774Z</updated>
+    <updated>2026-11-29T17:01:22.930Z</updated>
   </entry>
   <entry>
     <author>
@@ -290,7 +311,7 @@
 <img src="/win10-wsl-combo-terminus-ubuntu-oh-my-zsh-powerlevel10k/powerlevel10k.png" class="">]]>
     </summary>
     <title>Win10 WSL combo : Terminus + Ubuntu + Oh My Zsh + Powerlevel10k</title>
-    <updated>2026-11-08T10:26:20.758Z</updated>
+    <updated>2026-11-29T17:01:22.917Z</updated>
   </entry>
   <entry>
     <author>
@@ -306,7 +327,7 @@
       <![CDATA[<p>本篇只是閱讀原文後的譯文<br>原文出處： <a href="https://blog.strongbrew.io/rxjs-best-practices-in-angular">https://blog.strongbrew.io/rxjs-best-practices-in-angular</a></p>]]>
     </summary>
     <title>在 Angular 中請這樣用 RxJS</title>
-    <updated>2026-11-08T10:26:20.757Z</updated>
+    <updated>2026-11-29T17:01:22.916Z</updated>
   </entry>
   <entry>
     <author>
@@ -326,7 +347,7 @@
 <p>這表示寄件者與實際寄送 email 的網域不同，見 <a href="https://support.google.com/mail/answer/1311182">https://support.google.com/mail/answer/1311182</a></p>]]>
     </summary>
     <title>在 SendGrid 上驗證你的網域</title>
-    <updated>2026-11-08T10:26:20.755Z</updated>
+    <updated>2026-11-29T17:01:22.914Z</updated>
   </entry>
   <entry>
     <author>
@@ -343,7 +364,7 @@
 <p>接下來我們將用 <strong><a href="http://proxy.company.com/">http://proxy.company.com:80</a></strong>  這個  proxy server  為例，示範如何設置其他工具的 proxy。</p>]]>
     </summary>
     <title>Developer 最常用的 Proxy 設定</title>
-    <updated>2026-11-08T10:26:20.755Z</updated>
+    <updated>2026-11-29T17:01:22.914Z</updated>
   </entry>
   <entry>
     <author>
@@ -363,7 +384,7 @@
 <p>本文原發表於 <a]]>
     </summary>
     <title>Rails Webpacker 的 HTTPS 設定</title>
-    <updated>2026-11-08T10:26:20.750Z</updated>
+    <updated>2026-11-29T17:01:22.910Z</updated>
   </entry>
   <entry>
     <author>
@@ -383,7 +404,7 @@
 <p>本文原發表於 <a]]>
     </summary>
     <title>Rails 在開發環境中啟用 HTTPS</title>
-    <updated>2026-11-08T10:26:20.746Z</updated>
+    <updated>2026-11-29T17:01:22.906Z</updated>
   </entry>
   <entry>
     <author>
@@ -400,7 +421,7 @@
 <p>本文原發表於 <a]]>
     </summary>
     <title>My Macbook Pro 13&quot; 2019</title>
-    <updated>2026-11-08T10:26:20.747Z</updated>
+    <updated>2026-11-29T17:01:22.907Z</updated>
   </entry>
   <entry>
     <author>
@@ -418,28 +439,6 @@
 <p>本文原發表於 <a]]>
     </summary>
     <title>記一次 Boot Menu 找不到 Windows Boot Manager</title>
-    <updated>2026-11-08T10:26:20.750Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>楊竑昕</name>
-    </author>
-    <category term="技術文章" scheme="https://blog.yang-hong-xin.com/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/"/>
-    <category term="line" scheme="https://blog.yang-hong-xin.com/tags/line/"/>
-    <category term="rich menu" scheme="https://blog.yang-hong-xin.com/tags/rich-menu/"/>
-    <category term="chatbot" scheme="https://blog.yang-hong-xin.com/tags/chatbot/"/>
-    <category term="彈幕教室" scheme="https://blog.yang-hong-xin.com/tags/%E5%BD%88%E5%B9%95%E6%95%99%E5%AE%A4/"/>
-    <id>https://blog.yang-hong-xin.com/create-a-rich-menu-for-your-line-bot/</id>
-    <link href="https://blog.yang-hong-xin.com/create-a-rich-menu-for-your-line-bot/"/>
-    <published>2019-06-11T09:58:53.000Z</published>
-    <summary>
-      <![CDATA[<p>拖了好久，終於有時間幫 <a href="https://line.me/R/ti/p/%40kls1180p">彈幕教室</a> chatbot 裝個圖文選單啦，照著 <a href="https://developers.line.biz/en/docs/messaging-api/using-rich-menus/">官方教學</a> 做其實就沒問題囉，但還是把實作的過程紀錄下來備忘。</p>
-<p>順便打個廣告 <a href="https://github.com/danmu-classroom/danmu-classroom-screen">https://github.com/danmu-classroom/danmu-classroom-screen</a>，彈幕教室客戶端，下載即用免安裝，可以透過 Line 發送彈幕到螢幕上，歡迎來玩看看喔。</p>
-<img src="/create-a-rich-menu-for-your-line-bot/danmu-classroom-rich-menu.jpg" class="">
-
-<p>我的 rich menu  長這樣</p>]]>
-    </summary>
-    <title>來為你的 Line bot 加上一個圖文選單吧！</title>
-    <updated>2026-11-08T10:26:20.741Z</updated>
+    <updated>2026-11-29T17:01:22.910Z</updated>
   </entry>
 </feed>
