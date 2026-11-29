@@ -2,6 +2,7 @@
 title: 多台電腦、多種 AI 工具怎麼共用同一份設定？我的單一事實來源（SSOT）架構
 date: 2026-11-30 01:00:00
 thumbnail: single-source-of-truth-for-ai-agent-configs/cover.png
+cover: single-source-of-truth-for-ai-agent-configs/cover.png
 toc: true
 categories:
   - 技術文章
