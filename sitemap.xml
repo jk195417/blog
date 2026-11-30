@@ -2,15 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/rsu-espp-tax-and-gain-harvesting-in-taiwan/</loc>
-    
-    <lastmod>2026-11-30</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.yang-hong-xin.com/single-source-of-truth-for-ai-agent-configs/</loc>
     
     <lastmod>2026-11-30</lastmod>
@@ -21,6 +12,24 @@
   
   <url>
     <loc>https://blog.yang-hong-xin.com/precompute-income-tax/</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/rsu-espp-tax-and-gain-harvesting-in-taiwan/</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/make-your-powershell-fancy-by-windows-terminal-and-oh-my-posh/</loc>
     
     <lastmod>2026-11-30</lastmod>
     
@@ -48,15 +57,6 @@
   
   <url>
     <loc>https://blog.yang-hong-xin.com/unite-your-angular-coding-style-with-teammates-by-vscode-and-eslint-and-prettier/</loc>
-    
-    <lastmod>2026-11-30</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/make-your-powershell-fancy-by-windows-terminal-and-oh-my-posh/</loc>
     
     <lastmod>2026-11-30</lastmod>
     
@@ -209,6 +209,15 @@
   </url>
   
   <url>
+    <loc>https://blog.yang-hong-xin.com/network-graphing-in-javascript-force-graph/</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.yang-hong-xin.com/homebrew-best-package-manager-on-mac/</loc>
     
     <lastmod>2026-11-30</lastmod>
@@ -227,25 +236,7 @@
   </url>
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/network-graphing-in-javascript-force-graph/</loc>
-    
-    <lastmod>2026-11-30</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.yang-hong-xin.com/deploy-your-rails-app-to-heroku/</loc>
-    
-    <lastmod>2026-11-30</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/chinese-sentiment-analysis-using-baidu-aip-service/</loc>
     
     <lastmod>2026-11-30</lastmod>
     
@@ -263,6 +254,15 @@
   </url>
   
   <url>
+    <loc>https://blog.yang-hong-xin.com/install-python-3-6-on-ubuntu-18-04-lts/</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.yang-hong-xin.com/install-nvidia-gpu-driver-on-ubuntu-18-04-lts/</loc>
     
     <lastmod>2026-11-30</lastmod>
@@ -272,7 +272,7 @@
   </url>
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/install-tensorflow-1-12-with-gpu-support-on-ubuntu-18-04-lts/</loc>
+    <loc>https://blog.yang-hong-xin.com/chinese-sentiment-analysis-using-baidu-aip-service/</loc>
     
     <lastmod>2026-11-30</lastmod>
     
@@ -281,7 +281,7 @@
   </url>
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/install-python-3-6-on-ubuntu-18-04-lts/</loc>
+    <loc>https://blog.yang-hong-xin.com/install-tensorflow-1-12-with-gpu-support-on-ubuntu-18-04-lts/</loc>
     
     <lastmod>2026-11-30</lastmod>
     
@@ -335,6 +335,111 @@
 
   
   <url>
+    <loc>https://blog.yang-hong-xin.com/tags/heroku/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/cloudflare/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/ssl/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/dns/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/https/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/free/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/github/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/osx/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/brew/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/hexo/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/hexo-theme/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/yilia/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/python/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/ubuntu/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/nvidia-gpu-driver/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.yang-hong-xin.com/tags/baidu/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -356,28 +461,21 @@
   </url>
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/tags/heroku/</loc>
+    <loc>https://blog.yang-hong-xin.com/tags/tensorflow/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/tags/ruby/</loc>
+    <loc>https://blog.yang-hong-xin.com/tags/gpu/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/tags/rails/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/deploy/</loc>
+    <loc>https://blog.yang-hong-xin.com/tags/cuda/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -412,14 +510,21 @@
   </url>
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/tags/osx/</loc>
+    <loc>https://blog.yang-hong-xin.com/tags/ruby/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/tags/brew/</loc>
+    <loc>https://blog.yang-hong-xin.com/tags/rails/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/deploy/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -475,48 +580,6 @@
   </url>
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/tags/nvidia-gpu-driver/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/ubuntu/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/tensorflow/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/gpu/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/cuda/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/python/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.yang-hong-xin.com/tags/mkcert/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -538,7 +601,14 @@
   </url>
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/tags/ssl/</loc>
+    <loc>https://blog.yang-hong-xin.com/tags/os-x/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/macbook/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -566,21 +636,21 @@
   </url>
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/tags/os-x/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/macbook/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.yang-hong-xin.com/tags/proxy/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/webpack-dev-server/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/webpacker/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -595,13 +665,6 @@
   
   <url>
     <loc>https://blog.yang-hong-xin.com/tags/email/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/dns/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -629,34 +692,6 @@
   </url>
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/tags/webpack-dev-server/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/https/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/webpacker/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/c/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.yang-hong-xin.com/tags/rdbms/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -671,21 +706,7 @@
   </url>
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/tags/free/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/illustrator/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/alternative/</loc>
+    <loc>https://blog.yang-hong-xin.com/tags/c/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -706,105 +727,14 @@
   </url>
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/tags/cloudflare/</loc>
+    <loc>https://blog.yang-hong-xin.com/tags/illustrator/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/tags/github/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/hexo/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/hexo-theme/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/yilia/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/%E5%A0%B1%E7%A8%85/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/RSU/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/ESPP/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/%E6%9C%80%E4%BD%8E%E7%A8%85%E8%B2%A0%E5%88%B6/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/%E7%BE%8E%E8%82%A1/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/AI/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/Claude-Code/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/Antigravity/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/AGENTS-md/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B/</loc>
+    <loc>https://blog.yang-hong-xin.com/tags/alternative/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -874,20 +804,6 @@
   </url>
   
   <url>
-    <loc>https://blog.yang-hong-xin.com/tags/%E7%B6%9C%E6%89%80%E7%A8%85/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/tags/%E7%A8%85%E5%8B%99%E8%A6%8F%E5%8A%83/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.yang-hong-xin.com/tags/state-management/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -936,10 +852,101 @@
     <priority>0.2</priority>
   </url>
   
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/%E5%A0%B1%E7%A8%85/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/%E7%B6%9C%E6%89%80%E7%A8%85/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/%E7%A8%85%E5%8B%99%E8%A6%8F%E5%8A%83/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/AI/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/Claude-Code/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/Antigravity/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/AGENTS-md/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/RSU/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/ESPP/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/%E6%9C%80%E4%BD%8E%E7%A8%85%E8%B2%A0%E5%88%B6/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/tags/%E7%BE%8E%E8%82%A1/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
 
   
   <url>
     <loc>https://blog.yang-hong-xin.com/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.yang-hong-xin.com/categories/%E8%BB%9F%E9%AB%94%E5%88%86%E4%BA%AB/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -961,13 +968,6 @@
   
   <url>
     <loc>https://blog.yang-hong-xin.com/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/%E5%BE%9E-Ruby-%E5%88%B0-C/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yang-hong-xin.com/categories/%E8%BB%9F%E9%AB%94%E5%88%86%E4%BA%AB/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
