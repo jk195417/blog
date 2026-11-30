@@ -4,6 +4,8 @@ date: 2026-11-30 01:00:00
 thumbnail: single-source-of-truth-for-ai-agent-configs/cover.png
 cover: single-source-of-truth-for-ai-agent-configs/cover.png
 toc: true
+yi: 規則正本只維護一份、各 AI 工具只留薄入口
+ji: 換一台電腦或工具就把設定檔再複製一份
 categories:
   - 技術文章
 tags:
