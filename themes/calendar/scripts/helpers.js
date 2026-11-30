@@ -7,10 +7,21 @@
 const WEEKDAYS = ['日', '一', '二', '三', '四', '五', '六'];
 const MONTHS = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二'];
 
+const HTML_ENTITIES = {
+  amp: '&',
+  lt: '<',
+  gt: '>',
+  quot: '"',
+  '#39': "'",
+  '#x27': "'",
+  apos: "'",
+};
+
 function plain(html) {
   return String(html || '')
     .replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')
     .replace(/<[^>]+>/g, ' ')
+    .replace(/&(amp|lt|gt|quot|#39|#x27|apos);/gi, (_, name) => HTML_ENTITIES[name.toLowerCase()])
     .replace(/&[a-z#0-9]+;/gi, ' ');
 }
 
@@ -63,7 +74,7 @@ hexo.extend.helper.register('cal_post_days', function () {
     this.site.posts
       .sort('-date')
       .map((post) => ({ d: post.date.format('YYYY-MM-DD'), t: post.title, u: url_for(post.path) }))
-  );
+  ).replace(/</g, '\\u003c');
 });
 
 // Posts published on the same day as the given one.

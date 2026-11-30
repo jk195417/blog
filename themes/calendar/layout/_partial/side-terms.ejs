@@ -8,8 +8,8 @@
   <h2 class="bh"><span>翻頁</span><span class="sub">依年份</span></h2>
   <div class="years">
     <% const years = [...new Set(site.posts.sort('-date').map((p) => p.date.format('YYYY')))];
-       years.forEach((y, i) => { %>
-      <a class="num<%= i === 0 ? ' on' : '' %>" href="<%- url_for(config.archive_dir + '/' + y + '/') %>"><%= y %></a>
+       years.forEach((y) => { %>
+      <a class="num<%= String(page.year || '') === y ? ' on' : '' %>" href="<%- url_for(config.archive_dir + '/' + y + '/') %>"><%= y %></a>
     <% }) %>
   </div>
 </section>

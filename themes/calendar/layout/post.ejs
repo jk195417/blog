@@ -1,10 +1,11 @@
 <%
   const post = page;
   const minutes = cal_read_minutes(post);
-  const schedule = cal_schedule(post);
+  const schedule = post.toc !== false ? cal_schedule(post) : [];
   // Only an `updated:` written in the front-matter counts; the file's mtime
   // changes on any edit, even one that only touches front-matter.
-  const updatedSet = /^updated:\s*\S/m.test(String(post.raw || '').split(/^---\s*$/m)[1] || '');
+  const raw = String(post.raw || '').trimStart();
+  const updatedSet = raw.startsWith('---') && /^updated:\s*\S/m.test(raw.split(/^---\s*$/m)[1] || '');
   const updated = updatedSet && post.updated.format('YYYY-MM-DD') !== post.date.format('YYYY-MM-DD') ? post.updated : null;
   const sameDay = cal_same_day(post);
 %>
@@ -43,7 +44,7 @@
     <% if (theme.disqus_shortname && post.comments !== false) { %>
     <section class="paper comments">
       <h2 class="bh"><span>留言</span></h2>
-      <div id="disqus_thread" data-shortname="<%= theme.disqus_shortname %>" data-url="<%= full_url_for(post.path) %>" data-id="<%= post.path %>">
+      <div id="disqus_thread" data-shortname="<%= theme.disqus_shortname %>" data-url="<%= post.permalink %>" data-id="<%= post.disqusId || post.path %>">
         <button type="button" class="load-comments">載入 Disqus 留言</button>
       </div>
     </section>

@@ -6,7 +6,8 @@
   else if (is_tag()) pageTitle = '標籤：' + page.tag + '｜' + config.title;
   else if (is_archive()) pageTitle = '封存｜' + config.title;
   const description = (page.description || (page.excerpt ? strip_html(page.excerpt) : '') || config.description).replace(/\s+/g, ' ').trim().slice(0, 160);
-  const cover = page.thumbnail ? full_url_for(page.thumbnail) : '';
+  const coverImg = page.cover || page.thumbnail;
+  const cover = coverImg ? full_url_for(coverImg) : '';
 %><!DOCTYPE html>
 <html lang="<%= config.language %>">
 <head>
@@ -37,7 +38,7 @@
     <nav aria-label="主選單">
       <% Object.entries(theme.menu || {}).forEach(([name, link]) => {
         const internal = link.startsWith('/');
-        const here = internal && (link === '/' ? is_home() : ('/' + page.path).startsWith(decodeURI(url_for(link)))); %>
+        const here = internal && (link === '/' ? is_home() : decodeURI('/' + page.path).startsWith(decodeURI(url_for(link)))); %>
         <a href="<%- internal ? url_for(link) : link %>"<%- here ? ' class="on" aria-current="page"' : '' %><%- internal ? '' : ' rel="noopener"' %>><%= name %></a>
       <% }) %>
     </nav>

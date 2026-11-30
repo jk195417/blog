@@ -59,44 +59,6 @@ feed:
   icon: images/icon.png
   autodiscovery: true
   template: null
-jsonContent:
-  meta: true
-  dafts: false
-  file: content.json
-  keywords: undefined
-  dateFormat: undefined
-  pages:
-    title: true
-    slug: true
-    date: true
-    updated: true
-    comments: true
-    path: true
-    link: true
-    permalink: true
-    excerpt: true
-    keywords: false
-    text: true
-    raw: false
-    content: false
-    author: true
-  posts:
-    title: true
-    slug: true
-    date: true
-    updated: true
-    comments: true
-    path: true
-    link: true
-    permalink: true
-    excerpt: true
-    keywords: false
-    text: true
-    raw: false
-    content: false
-    author: true
-    categories: true
-    tags: true
 theme: calendar
 deploy:
   type: git
