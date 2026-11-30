@@ -6,8 +6,7 @@ thumbnail: my-macbook-pro-13-2019/image-1.png
 categories:
   - 生活
 tags:
-  - os-x
-  - macbook
+  - macOS
 ---
 
 > 本文原發表於 [Medium](https://medium.com/%E4%BA%BA%E7%94%9F%E6%AF%94%E5%AF%AB-code-%E9%9B%A3%E4%B8%80%E9%BB%9E%E9%BB%9E/my-macbook-pro-13-2019-248b4faf1f28)，2026-10-27 搬移至此。

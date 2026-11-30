@@ -1,9 +1,7 @@
 ---
 title: 代替 Illustrator 的免費繪圖軟體
 tags:
-  - free
-  - illustrator
-  - alternative
+  - 免費軟體
 thumbnail: free-or-open-source-illustrator-alternatives/green-svg-banner.svg
 toc: true
 categories:

@@ -1,8 +1,8 @@
 ---
 title: 在 Mac 上 安裝 Docker for Mac
 tags:
-  - docker
-  - mac
+  - Docker
+  - macOS
 toc: true
 thumbnail: install-docker-on-mac/docker-app-drag.png
 categories:

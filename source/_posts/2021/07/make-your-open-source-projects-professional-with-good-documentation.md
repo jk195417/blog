@@ -5,13 +5,8 @@ thumbnail: make-your-open-source-projects-professional-with-good-documentation/m
 categories:
   - 技術文章
 tags:
-  - readme
-  - changelog
-  - code of conduct
-  - contributing
-  - license
-  - repository
-  - documentation
+  - GitHub
+  - 軟體工程
 ---
 
 {% asset_img markdown.png %}

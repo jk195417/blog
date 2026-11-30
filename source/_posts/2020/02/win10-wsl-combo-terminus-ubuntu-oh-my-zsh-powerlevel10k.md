@@ -1,8 +1,8 @@
 ---
 title: 'Win10 WSL combo : Terminus + Ubuntu + Oh My Zsh + Powerlevel10k'
 tags:
-  - windows
-  - wsl
+  - Windows
+  - 終端機
 thumbnail: win10-wsl-combo-terminus-ubuntu-oh-my-zsh-powerlevel10k/microsoft-store.png
 toc: true
 categories:

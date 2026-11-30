@@ -6,12 +6,10 @@ thumbnail: github-pages-custom-domain-on-https-use-cloudflare/github-pages-custo
 categories:
   - 技術文章
 tags:
-  - github
-  - cloudflare
-  - ssl
-  - dns
-  - https
-  - free
+  - GitHub
+  - Cloudflare
+  - HTTPS
+  - DNS
 ---
 
 上一篇 {% post_link free-heroku-app-custom-domain-name-on-https-use-cloudflare %} 之後，這次要來幫 Github Pages 加上自訂網址與 https。本次就跳過了一些上次說過的事情（有興趣的讀者可以自行前往閱讀），直接帶大家走一遍設定流程。

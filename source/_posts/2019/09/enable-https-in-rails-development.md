@@ -6,11 +6,8 @@ thumbnail: enable-https-in-rails-development/image-1.png
 categories:
   - 技術文章
 tags:
-  - mkcert
-  - development
-  - localhost
-  - rails
-  - ssl
+  - Rails
+  - HTTPS
 ---
 
 > 本文原發表於 [Medium](https://medium.com/%E4%BA%BA%E7%94%9F%E6%AF%94%E5%AF%AB-code-%E9%9B%A3%E4%B8%80%E9%BB%9E%E9%BB%9E/rails-%E5%9C%A8%E9%96%8B%E7%99%BC%E7%92%B0%E5%A2%83%E4%B8%AD%E5%95%9F%E7%94%A8-https-74741d3b5183)，2026-10-27 搬移至此。

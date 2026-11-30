@@ -1,8 +1,7 @@
 ---
 title: Expression Index in RDBMS
 tags:
-  - rdbms
-  - index
+  - 資料庫
 toc: true
 thumbnail: expression-index-in-rdbms/kolar-io-lRoX0shwjUQ-unsplash.jpg
 categories:

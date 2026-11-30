@@ -6,12 +6,9 @@ categories:
   - 技術文章
   - 碩論
 tags:
-  - tensorflow
-  - gpu
-  - cuda
-  - ubuntu
-  - nlp
-  - python
+  - Python
+  - Ubuntu
+  - AI
 ---
 
 執行完之前介紹的 {% post_link install-nvidia-gpu-driver-on-ubuntu-18-04-lts %} 與 {% post_link install-python-3-6-on-ubuntu-18-04-lts %} 後，就可以為我們的作業系統安裝能透過 GPU 運算的 TensorFlow 啦。

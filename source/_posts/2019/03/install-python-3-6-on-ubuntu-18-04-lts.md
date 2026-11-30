@@ -6,8 +6,8 @@ categories:
   - 技術文章
   - 碩論
 tags:
-  - python
-  - ubuntu
+  - Python
+  - Ubuntu
 ---
 
 原則上，Ubuntu 18.04.1 LTS 已經內建 Python 3 了，保險起見先檢查一下：

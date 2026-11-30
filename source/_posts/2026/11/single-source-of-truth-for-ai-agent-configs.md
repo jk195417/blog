@@ -10,9 +10,6 @@ categories:
   - 技術文章
 tags:
   - AI
-  - Claude Code
-  - Antigravity
-  - AGENTS.md
   - 工作流程
 ---
 

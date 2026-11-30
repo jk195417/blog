@@ -6,11 +6,8 @@ thumbnail: rails-webpacker-https/image-1.png
 categories:
   - 技術文章
 tags:
-  - webpack-dev-server
-  - https
-  - rails
-  - webpacker
-  - ssl
+  - Rails
+  - HTTPS
 ---
 
 > 本文原發表於 [Medium](https://medium.com/%E4%BA%BA%E7%94%9F%E6%AF%94%E5%AF%AB-code-%E9%9B%A3%E4%B8%80%E9%BB%9E%E9%BB%9E/rails-webpacker-%E7%9A%84-https-%E8%A8%AD%E5%AE%9A-104d8ae7ee9)，2026-10-27 搬移至此。

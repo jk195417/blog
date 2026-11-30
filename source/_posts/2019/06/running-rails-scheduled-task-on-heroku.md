@@ -6,9 +6,9 @@ thumbnail: running-rails-scheduled-task-on-heroku/config.png
 categories:
   - 技術文章
 tags:
-  - ruby
-  - rails
-  - heroku
+  - Ruby
+  - Rails
+  - Heroku
 ---
 
 一般 Rails app 的定時任務是把 `ActiveJob` 包成一個 `rake task` 並透過 `crontab` 執行。這種架構的適合用在分鐘級別以上的定時任務。

@@ -6,10 +6,9 @@ thumbnail: deploy-your-rails-app-to-heroku/heroku.png
 categories:
   - 技術文章
 tags:
-  - heroku
-  - ruby
-  - rails
-  - deploy
+  - Ruby
+  - Rails
+  - Heroku
 ---
 
 Heroku 是一個 platform as a service 平台，可以部署專案在此，使用上非常方便的，當然方便的代價是價格，他的單位計算資源價格會高於 AWS。

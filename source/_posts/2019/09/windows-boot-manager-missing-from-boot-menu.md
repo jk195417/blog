@@ -6,9 +6,7 @@ thumbnail: windows-boot-manager-missing-from-boot-menu/image-1.png
 categories:
   - 技術文章
 tags:
-  - boot-configuration-data
-  - windows-boot-error
-  - windows
+  - Windows
 ---
 
 > 本文原發表於 [Medium](https://medium.com/%E4%BA%BA%E7%94%9F%E6%AF%94%E5%AF%AB-code-%E9%9B%A3%E4%B8%80%E9%BB%9E%E9%BB%9E/%E8%A8%98%E4%B8%80%E6%AC%A1-boot-menu-%E6%89%BE%E4%B8%8D%E5%88%B0-windows-boot-manager-d6e509124100)，2026-10-27 搬移至此。

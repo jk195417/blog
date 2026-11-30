@@ -1,9 +1,8 @@
 ---
 title: 在 SendGrid 上驗證你的網域
 tags:
-  - sendgrid
-  - email
-  - dns
+  - DNS
+  - 網路
 toc: true
 thumbnail: authenticate-your-domain-on-sendgrid/which-domain.png
 categories:

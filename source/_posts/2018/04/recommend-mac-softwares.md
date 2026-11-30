@@ -6,9 +6,8 @@ thumbnail: recommend-mac-softwares/popcorn-time.png
 categories:
   - 軟體分享
 tags:
-  - osx
-  - brew
-  - free
+  - macOS
+  - 免費軟體
 ---
 
 每個軟體會附上官網連結，有支援透過 [Homebrew](https://brew.sh/) 一行指令安裝的話會一起把指令附上。

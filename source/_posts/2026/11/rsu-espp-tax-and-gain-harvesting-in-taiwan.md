@@ -10,9 +10,6 @@ categories:
   - 理財
 tags:
   - 報稅
-  - RSU
-  - ESPP
-  - 最低稅負制
   - 美股
 ---
 
