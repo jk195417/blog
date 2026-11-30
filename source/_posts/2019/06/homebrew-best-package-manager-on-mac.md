@@ -6,8 +6,8 @@ thumbnail: homebrew-best-package-manager-on-mac/brew-icon.png
 categories:
   - 技術文章
 tags:
-  - osx
-  - brew
+  - macOS
+  - 開發工具
 ---
 
 就像 Ubuntu 上的 apt，可以透過命令列安裝套件，更新套件。

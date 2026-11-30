@@ -6,11 +6,7 @@ thumbnail: create-a-rich-menu-for-your-line-bot/dashboard.png
 categories:
   - 技術文章
 tags:
-  - line
-  - rich menu
-  - chatbot
-  - 彈幕教室
-
+  - Chatbot
 ---
 
 拖了好久，終於有時間幫 [彈幕教室](https://line.me/R/ti/p/%40kls1180p) chatbot 裝個圖文選單啦，照著 [官方教學](https://developers.line.biz/en/docs/messaging-api/using-rich-menus/) 做其實就沒問題囉，但還是把實作的過程紀錄下來備忘。

@@ -5,7 +5,7 @@ thumbnail: use-finite-state-machine-to-manage-state/redux-lifecycle.png
 categories:
   - 技術文章
 tags:
-  - state management
+  - 軟體工程
 toc: true
 ---
 

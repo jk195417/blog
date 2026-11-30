@@ -3,8 +3,8 @@ title: 在 Angular 中請這樣用 RxJS
 categories:
   - 技術文章
 tags:
-  - angular
-  - rxjs
+  - Angular
+  - JavaScript
 thumbnail: using-rxjs-this-way-in-angular/angular+rxjs.png
 toc: true
 date: 2020-02-10 21:25:06

@@ -7,9 +7,7 @@ categories:
   - 技術文章
   - 碩論
 tags:
-  - javascript
-  - graph
-  - data visualization
+  - JavaScript
 ---
 
 分析網路關係，並將資料視覺化，最常見的就是 network graph。

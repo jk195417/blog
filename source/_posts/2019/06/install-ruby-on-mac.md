@@ -6,9 +6,8 @@ thumbnail: install-ruby-on-mac/ruby-icon.png
 categories:
   - 技術文章
 tags:
-  - ruby
-  - rvm
-  - osx
+  - Ruby
+  - macOS
 ---
 
 Mac OS X 內建的 Ruby 版本並非最新版，只安裝了維持系統運行，最低需求版本的 Ruby，所以要安裝最新版本的 Ruby 就得額外安裝。

@@ -6,8 +6,8 @@ toc: true
 categories:
   - 技術文章
 tags:
-  - terminal
-  - powershell
+  - Windows
+  - 終端機
 ---
 
 ## Goals

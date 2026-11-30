@@ -5,13 +5,8 @@ thumbnail: unite-your-angular-coding-style-with-teammates-by-vscode-and-eslint-a
 categories:
   - 技術文章
 tags:
-  - angular
-  - vscode
-  - eslint
-  - prettier
-  - linter
-  - formatter
-  - coding style
+  - Angular
+  - 開發工具
 toc: true
 ---
 

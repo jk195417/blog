@@ -1,8 +1,8 @@
 ---
 title: '從 Ruby 到 C# - operators'
 tags:
-  - ruby
-  - 'c#'
+  - Ruby
+  - C#
 thumbnail: from-ruby-to-c-sharp/ruby-and-c-sharp-icons.png
 toc: true
 categories:

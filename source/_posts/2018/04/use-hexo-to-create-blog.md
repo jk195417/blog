@@ -5,9 +5,7 @@ toc: true
 categories:
   - 技術文章
 tags:
-  - hexo
-  - hexo-theme
-  - yilia
+  - Hexo
 ---
 
 # 安裝 Hexo

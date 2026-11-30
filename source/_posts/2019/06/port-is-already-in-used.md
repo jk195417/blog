@@ -5,8 +5,7 @@ thumbnail: port-is-already-in-used/i-will-find-you.jpg
 categories:
   - 技術文章
 tags:
-  - kill
-  - pid
+  - 終端機
 ---
 
 有看過即刻救援嗎？我們只需要像史上最強老爸一樣，即可解決此問題。

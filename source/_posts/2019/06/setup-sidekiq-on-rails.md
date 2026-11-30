@@ -6,9 +6,8 @@ thumbnail: setup-sidekiq-on-rails/sidekiq.png
 categories:
   - 技術文章
 tags:
-  - ruby
-  - rails
-  - sidekiq
+  - Ruby
+  - Rails
 ---
 
 [Sidekiq](https://github.com/mperham/sidekiq) 是一個能夠並發處理 Ruby 任務的套件，大致上的運作方法是：將任務 push 至 redis 的 queue 中，sidekiq 的 workers 再到 queue 一個個 pop 任務出來運算。

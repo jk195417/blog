@@ -6,8 +6,7 @@ categories:
   - 技術文章
   - 碩論
 tags:
-  - nvidia gpu driver
-  - ubuntu
+  - Ubuntu
 ---
 列出支援的顯示卡驅動：
 

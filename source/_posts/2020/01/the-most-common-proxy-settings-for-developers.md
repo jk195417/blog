@@ -6,7 +6,8 @@ thumbnail: the-most-common-proxy-settings-for-developers/proxy.png
 categories:
   - 技術文章
 tags:
-  - proxy
+  - 網路
+  - 開發工具
 ---
 
 本文整理了`系統環境變數`、 `git`、`curl`、`wget`、`npm`、`bundler`、`nuget`、`brew`、`apt` 與 `chocolatey` 等多種下載工具的 proxy 設定。

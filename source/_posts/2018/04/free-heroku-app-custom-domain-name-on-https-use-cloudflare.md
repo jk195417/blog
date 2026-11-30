@@ -6,12 +6,10 @@ thumbnail: free-heroku-app-custom-domain-name-on-https-use-cloudflare/cloudflare
 categories:
   - 技術文章
 tags:
-  - heroku
-  - cloudflare
-  - ssl
-  - dns
-  - https
-  - free
+  - Heroku
+  - Cloudflare
+  - HTTPS
+  - DNS
 ---
 
 近年來資安漏洞頻傳，透過 http 明文傳送機敏資訊造成的傷害也早已不是什麼新聞了，替網站加上 https 是勢在必行。
