@@ -11,7 +11,7 @@
   <rights>All rights reserved 2026, 楊竑昕</rights>
   <subtitle>楊竑昕的部落格</subtitle>
   <title>Hong Xin's Blog</title>
-  <updated>2026-11-30T13:51:56.092Z</updated>
+  <updated>2026-12-04T04:56:05.476Z</updated>
   <entry>
     <author>
       <name>楊竑昕</name>
@@ -28,7 +28,7 @@
 <p>這篇整理我在這三個環境實測跑通的做法：<strong>把「規則正本」與「工具入口」拆開，維持單一事實來源（SSOT）</strong>。不論你是靠雲端硬碟整理檔案的一般 AI 使用者，還是維護多個專案的軟體工程師，都能直接套用。</p>]]>
     </summary>
     <title>多台電腦、多種 AI 工具怎麼共用同一份設定？我的單一事實來源（SSOT）架構</title>
-    <updated>2026-11-30T13:51:56.092Z</updated>
+    <updated>2026-12-04T04:56:05.476Z</updated>
   </entry>
   <entry>
     <author>
@@ -45,7 +45,7 @@
 <p>這篇整理我自己的算法和每年的固定動作。所有範例數字都是<strong>虛構</strong>的，稅率與扣除額用 115 年度（2027 年 5 月申報）的公告金額。</p>]]>
     </summary>
     <title>外商員工的 RSU/ESPP 在台灣怎麼報稅，以及每年 12 月的獲利收割</title>
-    <updated>2026-11-30T13:51:56.091Z</updated>
+    <updated>2026-12-04T04:56:05.475Z</updated>
   </entry>
   <entry>
     <author>
@@ -63,7 +63,7 @@
 <p>這件事本來很花時間，今年我用 AI 協助整理資料和驗證，文中會在適當的地方說明它幫了什麼。</p>]]>
     </summary>
     <title>11 月就把明年 5 月的所得稅算出來：提前精算的方法</title>
-    <updated>2026-11-30T13:51:56.090Z</updated>
+    <updated>2026-12-04T04:56:05.475Z</updated>
   </entry>
   <entry>
     <author>
@@ -90,7 +90,7 @@
 <p>其實啊，專案剛起步時，我們可以先從基礎的做起，例如這些被 check in 在各個知名 Git Repositories 中的文件</p>]]>
     </summary>
     <title>為你的開源專案加些文件 讓它看起來很專業吧</title>
-    <updated>2026-11-30T13:51:56.089Z</updated>
+    <updated>2026-12-04T04:56:05.474Z</updated>
   </entry>
   <entry>
     <author>
@@ -118,7 +118,7 @@
     <title>
       <![CDATA[Unite Your Angular Coding Style With Teammates By Visual Studio Code & ESLint & Prettier]]>
     </title>
-    <updated>2026-11-30T13:51:56.089Z</updated>
+    <updated>2026-12-04T04:56:05.474Z</updated>
   </entry>
   <entry>
     <author>
@@ -139,7 +139,7 @@
 </ul>]]>
     </summary>
     <title>Use Finite-state Machine to manage state</title>
-    <updated>2026-11-30T13:51:56.089Z</updated>
+    <updated>2026-12-04T04:56:05.474Z</updated>
   </entry>
   <entry>
     <author>
@@ -167,7 +167,7 @@
 <p>Maybe only need to takes 15 mins to set everything right.</p>]]>
     </summary>
     <title>Make your PowerShell fancy by Windows Terminal and Oh My Posh</title>
-    <updated>2026-11-30T13:51:56.089Z</updated>
+    <updated>2026-12-04T04:56:05.474Z</updated>
   </entry>
   <entry>
     <author>
@@ -183,7 +183,7 @@
 <p>那或許你可以試試這些開源（或免費）的繪圖軟體，有機會替你省下每個月 1000 元的 Adobe Illustrator 喔！</p>]]>
     </summary>
     <title>代替 Illustrator 的免費繪圖軟體</title>
-    <updated>2026-11-30T13:51:56.077Z</updated>
+    <updated>2026-12-04T04:56:05.468Z</updated>
   </entry>
   <entry>
     <author>
@@ -210,7 +210,7 @@
 <p>當安裝完成後，我們就能在右上角的工具欄看到鯨魚 🐳 icon</p>]]>
     </summary>
     <title>在 Mac 上 安裝 Docker for Mac</title>
-    <updated>2026-11-30T13:51:56.067Z</updated>
+    <updated>2026-12-04T04:56:05.462Z</updated>
   </entry>
   <entry>
     <author>
@@ -231,7 +231,7 @@
 <p>I will use <strong>PostgreSQL</strong> as an example in this article because it is my favorite database.</p>]]>
     </summary>
     <title>Expression Index in RDBMS</title>
-    <updated>2026-11-30T13:51:56.058Z</updated>
+    <updated>2026-12-04T04:56:05.457Z</updated>
   </entry>
   <entry>
     <author>
@@ -249,7 +249,7 @@
 <p>欸，不是，我們快速帶過相同用法的 operators ，然後聊聊有差異的地方，這樣總行了吧</p>]]>
     </summary>
     <title>從 Ruby 到 C# - operators</title>
-    <updated>2026-11-30T13:51:56.064Z</updated>
+    <updated>2026-12-04T04:56:05.460Z</updated>
   </entry>
   <entry>
     <author>
@@ -272,7 +272,7 @@
 </blockquote>]]>
     </summary>
     <title>從 Ruby 到 C#</title>
-    <updated>2026-11-30T13:51:56.065Z</updated>
+    <updated>2026-12-04T04:56:05.461Z</updated>
   </entry>
   <entry>
     <author>
@@ -290,7 +290,7 @@
 <img src="/win10-wsl-combo-terminus-ubuntu-oh-my-zsh-powerlevel10k/powerlevel10k.png" class="">]]>
     </summary>
     <title>Win10 WSL combo : Terminus + Ubuntu + Oh My Zsh + Powerlevel10k</title>
-    <updated>2026-11-30T13:51:56.047Z</updated>
+    <updated>2026-12-04T04:56:05.451Z</updated>
   </entry>
   <entry>
     <author>
@@ -306,15 +306,15 @@
       <![CDATA[<p>本篇只是閱讀原文後的譯文<br>原文出處： <a href="https://blog.strongbrew.io/rxjs-best-practices-in-angular">https://blog.strongbrew.io/rxjs-best-practices-in-angular</a></p>]]>
     </summary>
     <title>在 Angular 中請這樣用 RxJS</title>
-    <updated>2026-11-30T13:51:56.046Z</updated>
+    <updated>2026-12-04T04:56:05.450Z</updated>
   </entry>
   <entry>
     <author>
       <name>楊竑昕</name>
     </author>
     <category term="技術文章" scheme="https://blog.yang-hong-xin.com/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/"/>
-    <category term="網路" scheme="https://blog.yang-hong-xin.com/tags/%E7%B6%B2%E8%B7%AF/"/>
     <category term="DNS" scheme="https://blog.yang-hong-xin.com/tags/DNS/"/>
+    <category term="網路" scheme="https://blog.yang-hong-xin.com/tags/%E7%B6%B2%E8%B7%AF/"/>
     <id>https://blog.yang-hong-xin.com/authenticate-your-domain-on-sendgrid/</id>
     <link href="https://blog.yang-hong-xin.com/authenticate-your-domain-on-sendgrid/"/>
     <published>2020-02-02T14:00:18.000Z</published>
@@ -325,7 +325,7 @@
 <p>這表示寄件者與實際寄送 email 的網域不同，見 <a href="https://support.google.com/mail/answer/1311182">https://support.google.com/mail/answer/1311182</a></p>]]>
     </summary>
     <title>在 SendGrid 上驗證你的網域</title>
-    <updated>2026-11-30T13:51:56.042Z</updated>
+    <updated>2026-12-04T04:56:05.448Z</updated>
   </entry>
   <entry>
     <author>
@@ -343,15 +343,15 @@
 <p>接下來我們將用 <strong><a href="http://proxy.company.com/">http://proxy.company.com:80</a></strong>  這個  proxy server  為例，示範如何設置其他工具的 proxy。</p>]]>
     </summary>
     <title>Developer 最常用的 Proxy 設定</title>
-    <updated>2026-11-30T13:51:56.042Z</updated>
+    <updated>2026-12-04T04:56:05.448Z</updated>
   </entry>
   <entry>
     <author>
       <name>楊竑昕</name>
     </author>
     <category term="技術文章" scheme="https://blog.yang-hong-xin.com/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/"/>
-    <category term="Rails" scheme="https://blog.yang-hong-xin.com/tags/Rails/"/>
     <category term="HTTPS" scheme="https://blog.yang-hong-xin.com/tags/HTTPS/"/>
+    <category term="Rails" scheme="https://blog.yang-hong-xin.com/tags/Rails/"/>
     <id>https://blog.yang-hong-xin.com/rails-webpacker-https/</id>
     <link href="https://blog.yang-hong-xin.com/rails-webpacker-https/"/>
     <published>2019-10-08T06:49:32.000Z</published>
@@ -360,15 +360,15 @@
 <p>本文原發表於 <a]]>
     </summary>
     <title>Rails Webpacker 的 HTTPS 設定</title>
-    <updated>2026-11-30T13:51:56.037Z</updated>
+    <updated>2026-12-04T04:56:05.445Z</updated>
   </entry>
   <entry>
     <author>
       <name>楊竑昕</name>
     </author>
     <category term="技術文章" scheme="https://blog.yang-hong-xin.com/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/"/>
-    <category term="Rails" scheme="https://blog.yang-hong-xin.com/tags/Rails/"/>
     <category term="HTTPS" scheme="https://blog.yang-hong-xin.com/tags/HTTPS/"/>
+    <category term="Rails" scheme="https://blog.yang-hong-xin.com/tags/Rails/"/>
     <id>https://blog.yang-hong-xin.com/enable-https-in-rails-development/</id>
     <link href="https://blog.yang-hong-xin.com/enable-https-in-rails-development/"/>
     <published>2019-09-24T06:48:15.000Z</published>
@@ -377,7 +377,7 @@
 <p>本文原發表於 <a]]>
     </summary>
     <title>Rails 在開發環境中啟用 HTTPS</title>
-    <updated>2026-11-30T13:51:56.031Z</updated>
+    <updated>2026-12-04T04:56:05.442Z</updated>
   </entry>
   <entry>
     <author>
@@ -393,7 +393,7 @@
 <p>本文原發表於 <a]]>
     </summary>
     <title>My Macbook Pro 13&quot; 2019</title>
-    <updated>2026-11-30T13:51:56.032Z</updated>
+    <updated>2026-12-04T04:56:05.443Z</updated>
   </entry>
   <entry>
     <author>
@@ -409,6 +409,6 @@
 <p>本文原發表於 <a]]>
     </summary>
     <title>記一次 Boot Menu 找不到 Windows Boot Manager</title>
-    <updated>2026-11-30T13:51:56.036Z</updated>
+    <updated>2026-12-04T04:56:05.445Z</updated>
   </entry>
 </feed>
