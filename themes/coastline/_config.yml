@@ -1,0 +1,48 @@
+# 小鎮海線書頁主題（themes/coastline）預設設定。
+# 可在部落格根目錄的 _config.coastline.yml 覆寫。
+
+# 頁首左上角主站名；留空預設使用 _config.yml 的 subtitle 或 title
+brand: 楊竑昕的部落格
+brand_en: Hong Xin's Blog
+
+# 頁首景觀帶左上角低調地誌標記
+location_label: KAOHSIUNG · TAIWAN
+
+# 頁首主導覽選單（以 / 開頭為站內連結，其餘為外部連結）
+menu:
+  首頁: /
+  分類: /categories/
+  標籤: /tags/
+  封存: /archives/
+  搜尋: /search/
+  關於: https://yang-hong-xin.com/me
+
+# 右側作者卡設定（avatar 優先於 gravatar；兩者皆空時顯示 seal 印記）
+author:
+  name: 楊竑昕
+  en: Aaron
+  seal: 昕
+  avatar:
+  gravatar:
+  bio: 軟體工程師，記錄程式開發、AI 工作流整理與台灣外商理財報稅筆記。
+  about_url: https://yang-hong-xin.com/me
+
+# 首頁快速篩選分類（留空則自動取文章數前 3 大分類）
+quick_filters:
+  - 技術文章
+  - 理財
+  - 軟體分享
+
+favicon: /images/favicon.png
+rss: /atom.xml
+
+# 文章頁底部的 Disqus 留言；留空就不顯示
+disqus_shortname:
+
+footer:
+  quote: Kindness is costless but also priceless.
+  quote_author: Warren Buffett
+  location: KAOHSIUNG, TAIWAN
+  github: https://github.com/jk195417/blog
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/

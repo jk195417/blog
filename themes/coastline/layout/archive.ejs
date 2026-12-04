@@ -1,0 +1,41 @@
+<%
+  let kicker = 'ARCHIVE';
+  let heading = '文章封存';
+  if (is_category()) { kicker = 'CATEGORY'; heading = '分類：' + page.category; }
+  else if (is_tag()) { kicker = 'TAG'; heading = '標籤：#' + page.tag; }
+  else if (page.year) { kicker = 'YEAR ARCHIVE'; heading = page.year + ' 年' + (page.month ? ' ' + page.month + ' 月' : ''); }
+
+  const posts = page.posts.toArray();
+  const groups = [];
+  posts.forEach((post) => {
+    const key = post.date.format('YYYY-MM');
+    let g = groups[groups.length - 1];
+    if (!g || g.key !== key) groups.push(g = { key, label: post.date.format('YYYY 年 M 月'), posts: [] });
+    g.posts.push(post);
+  });
+%>
+<div class="grid-2">
+  <div class="col-main">
+    <header class="sheet page-banner">
+      <span class="page-kicker"><%= kicker %></span>
+      <h1><%= heading %></h1>
+      <p class="num">共 <%= page.posts.length %> 篇文章</p>
+    </header>
+
+    <section class="sheet list-sheet">
+      <% groups.forEach((g) => { %>
+        <h2 class="archive-group-title"><span><%= g.label %></span><small class="num"><%= g.posts.length %> 篇</small></h2>
+        <ul class="post-list">
+          <% g.posts.forEach((post) => { %>
+            <%- partial('_partial/post-row', { post }) %>
+          <% }) %>
+        </ul>
+      <% }) %>
+      <%- partial('_partial/pager') %>
+    </section>
+  </div>
+
+  <aside class="col-side">
+    <%- partial('_partial/sidebar') %>
+  </aside>
+</div>

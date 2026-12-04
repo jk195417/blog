@@ -1,0 +1,7 @@
+<% if (page.total > 1) { %>
+<nav class="pager" aria-label="分頁">
+  <% if (page.prev) { %><a href="<%- url_for(page.prev_link) %>">← 較新的文章</a><% } else { %><span></span><% } %>
+  <span class="num">第 <%= page.current %> / <%= page.total %> 頁</span>
+  <% if (page.next) { %><a href="<%- url_for(page.next_link) %>">較早的文章 →</a><% } else { %><span></span><% } %>
+</nav>
+<% } %>

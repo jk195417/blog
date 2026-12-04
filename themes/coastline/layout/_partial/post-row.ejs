@@ -1,0 +1,21 @@
+<%
+  const cat = coast_cat_info(post);
+  const minutes = coast_read_minutes(post);
+  const excerpt = coast_excerpt(post, 108);
+  const badgeText = post.badge || post.highlight || '';
+%>
+<li class="post-row" data-post-cats="<%= cat.all.join('|') %>">
+  <div class="cat-tile kind-<%= cat.kind %>" aria-hidden="true">
+    <%- partial('_partial/cat-icon', { kind: cat.kind }) %>
+  </div>
+  <div>
+    <div class="post-row-meta">
+      <time class="num" datetime="<%= post.date.toISOString() %>"><%= post.date.format('YYYY.MM.DD') %></time>
+      <span class="cat-badge kind-<%= cat.kind %>"><%= cat.name %></span>
+      <span class="num">約 <%= minutes %> 分鐘</span>
+      <% if (badgeText) { %><span class="hl-pill"><%= badgeText %></span><% } %>
+    </div>
+    <h3 class="post-row-title"><a href="<%- url_for(post.path) %>"><%= post.title %></a></h3>
+    <% if (excerpt) { %><p class="post-row-excerpt"><%= excerpt %></p><% } %>
+  </div>
+</li>

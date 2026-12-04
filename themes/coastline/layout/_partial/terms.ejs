@@ -1,0 +1,24 @@
+<%
+  const list = site[kind].sort('-length').filter((t) => t.length).toArray();
+  const isTags = kind === 'tags';
+%>
+<div class="grid-2">
+  <div class="col-main">
+    <header class="sheet page-banner">
+      <span class="page-kicker"><%= isTags ? 'TAGS' : 'CATEGORIES' %></span>
+      <h1><%= isTags ? '文章標籤' : '文章分類' %></h1>
+      <p class="num">共 <%= list.length %> 個<%= isTags ? '標籤' : '分類' %></p>
+    </header>
+    <div class="sheet chips-wrap">
+      <% list.forEach((t) => { %>
+        <a class="term-chip" href="<%- url_for(t.path) %>">
+          <span><%= isTags ? '#' : '' %><%= t.name %></span>
+          <b class="num"><%= t.length %></b>
+        </a>
+      <% }) %>
+    </div>
+  </div>
+  <aside class="col-side">
+    <%- partial('_partial/sidebar') %>
+  </aside>
+</div>

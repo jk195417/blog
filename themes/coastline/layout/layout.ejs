@@ -1,0 +1,93 @@
+<%
+  const brand = theme.brand || config.subtitle || config.title;
+  const brandEn = theme.brand_en || (brand !== config.title ? config.title : '');
+  let pageTitle = config.title;
+  if (is_post() || (page.title && !is_home())) pageTitle = page.title + '｜' + brand;
+  else if (is_category()) pageTitle = '分類：' + page.category + '｜' + brand;
+  else if (is_tag()) pageTitle = '標籤：' + page.tag + '｜' + brand;
+  else if (is_archive()) pageTitle = '封存｜' + brand;
+  else pageTitle = brand + (brandEn ? ' · ' + brandEn : '');
+
+  const description = (page.description || (page.excerpt ? strip_html(page.excerpt) : '') || config.description)
+    .replace(/\s+/g, ' ').trim().slice(0, 160);
+  const coverImg = page.cover || page.thumbnail;
+  const cover = coverImg ? full_url_for(coverImg) : '';
+  const canonicalUrl = full_url_for(page.path).replace(/index\.html$/, '');
+%><!DOCTYPE html>
+<html lang="<%= config.language %>" data-theme="morning">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= pageTitle %></title>
+  <meta name="description" content="<%= description %>">
+  <meta name="author" content="<%= config.author %>">
+  <link rel="canonical" href="<%= canonicalUrl %>">
+  <meta property="og:type" content="<%= is_post() ? 'article' : 'website' %>">
+  <meta property="og:title" content="<%= page.title || brand %>">
+  <meta property="og:description" content="<%= description %>">
+  <meta property="og:url" content="<%= canonicalUrl %>">
+  <meta property="og:site_name" content="<%= brand %>">
+  <% if (cover) { %><meta property="og:image" content="<%= cover %>">
+  <meta name="twitter:card" content="summary_large_image"><% } %>
+  <% if (theme.favicon) { %><link rel="icon" href="<%- url_for(theme.favicon) %>"><% } %>
+  <% if (theme.rss) { %><link rel="alternate" type="application/atom+xml" title="<%= brand %>" href="<%- url_for(theme.rss) %>"><% } %>
+  <script>(function(){try{var t=localStorage.getItem('coastline-theme');if(t==='morning'||t==='dusk'||t==='night')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap">
+  <%- css('css/coastline') %>
+</head>
+<body>
+  <a class="skip" href="#main">跳到內容</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="<%- url_for('/') %>">
+        <!-- Minimal 2D coastal gable & horizon emblem -->
+        <svg class="brand-mark" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M 2 20 L 7 20 L 7 12 L 13 6.5 L 19 12 L 19 20 L 24 20" />
+          <path d="M 10.5 20 L 10.5 15 L 15.5 15 L 15.5 20" stroke-width="1.2" />
+          <path d="M 3 23.2 Q 13 21.8 23 23.2" stroke-width="1.1" opacity="0.7" />
+        </svg>
+        <span class="brand-title"><%= brand %></span>
+        <% if (brandEn) { %><span class="brand-en"><%= brandEn %></span><% } %>
+      </a>
+      <nav class="site-nav" aria-label="主選單">
+        <% Object.entries(theme.menu || {}).forEach(([name, link]) => {
+          const internal = link.startsWith('/');
+          const here = internal && (link === '/' ? is_home() : decodeURI('/' + page.path).startsWith(decodeURI(url_for(link)))); %>
+          <a href="<%- internal ? url_for(link) : link %>"<%- here ? ' class="on" aria-current="page"' : '' %><%- internal ? '' : ' rel="noopener"' %>><%= name %></a>
+        <% }) %>
+      </nav>
+      <% if (!is_home()) { %>
+      <div class="header-mood" role="group" aria-label="閱讀光線模式">
+        <button type="button" class="mood-btn" data-set-theme="morning" aria-pressed="true" title="晨間"><span class="mood-ico" aria-hidden="true">☀</span></button>
+        <button type="button" class="mood-btn" data-set-theme="dusk" aria-pressed="false" title="黃昏"><span class="mood-ico" aria-hidden="true">◐</span></button>
+        <button type="button" class="mood-btn" data-set-theme="night" aria-pressed="false" title="夜燈"><span class="mood-ico" aria-hidden="true">☾</span></button>
+      </div>
+      <% } %>
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+    <%- body %>
+  </main>
+
+  <footer class="site-footer">
+    <% if (theme.footer && theme.footer.quote) { %>
+    <blockquote class="footer-quote">
+      <p>“<%= theme.footer.quote %>”</p>
+      <% if (theme.footer.quote_author) { %><cite>— <%= theme.footer.quote_author %></cite><% } %>
+    </blockquote>
+    <% } %>
+    <div class="footer-meta">
+      <span>© 2018–<%= date(Date.now(), 'YYYY') %> <%= config.author %><% if (theme.footer && theme.footer.location) { %> · <span class="num"><%= theme.footer.location %></span><% } %></span>
+      <div class="footer-links">
+        <% if (theme.footer && theme.footer.license) { %><a href="<%- theme.footer.license_url %>" rel="license noopener"><%= theme.footer.license %></a><% } %>
+        <% if (theme.rss) { %><a href="<%- url_for(theme.rss) %>">RSS</a><% } %>
+        <% if (theme.footer && theme.footer.github) { %><a href="<%- theme.footer.github %>" rel="noopener">GitHub</a><% } %>
+      </div>
+    </div>
+  </footer>
+  <%- js('js/coastline') %>
+</body>
+</html>

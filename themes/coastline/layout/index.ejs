@@ -1,0 +1,82 @@
+<%
+  const posts = page.posts.toArray();
+  const isFirst = page.current === 1;
+  const lead = isFirst ? posts[0] : null;
+  const rest = isFirst ? posts.slice(1) : posts;
+  const leadCat = lead ? coast_cat_info(lead) : null;
+  const leadMin = lead ? coast_read_minutes(lead) : 0;
+  const filters = (theme.quick_filters && theme.quick_filters.length)
+    ? theme.quick_filters
+    : site.categories.sort('-length').filter((c) => c.length).map((c) => c.name).slice(0, 3);
+%>
+
+<%- partial('_partial/skyline') %>
+
+<div class="grid-2">
+  <div class="col-main">
+    <% if (lead) { %>
+    <article class="sheet ticket-card">
+      <div class="ticket-stub">
+        <div class="ticket-icon" aria-hidden="true">
+          <%- partial('_partial/cat-icon', { kind: leadCat.kind }) %>
+        </div>
+        <span class="ticket-cat"><%= leadCat.name %></span>
+        <span class="ticket-min num"><%= coast_pad(leadMin) %> MIN</span>
+        <time class="ticket-date num" datetime="<%= lead.date.toISOString() %>"><%= lead.date.format('YYYY.MM.DD') %></time>
+      </div>
+      <div class="ticket-body">
+        <div>
+          <div class="ticket-eyebrow">
+            <span class="hl-pill"><%= lead.badge || lead.highlight || '最新專文' %></span>
+            <span class="num">第 <%= site.posts.length %> 篇</span>
+          </div>
+          <h1 class="ticket-title"><a href="<%- url_for(lead.path) %>"><%= lead.title %></a></h1>
+          <p class="ticket-excerpt"><%= coast_excerpt(lead, 125) %></p>
+          <a class="read-more" href="<%- url_for(lead.path) %>">閱讀全文 →</a>
+        </div>
+        <!-- Minimal 2D duotone editorial spot diagram -->
+        <div class="ticket-spot" aria-hidden="true">
+          <svg viewBox="0 0 120 90" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="40" y="10" width="40" height="26" rx="2" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5"/>
+            <path d="M48 19h24M48 25h16" stroke="var(--accent)" stroke-width="1.2"/>
+            <circle cx="72" cy="25" r="2.2" fill="var(--hl-ink)"/>
+            <path d="M52 36 L30 56 M68 36 L90 56" stroke="var(--sky-detail)" stroke-width="1.2" stroke-dasharray="3 3"/>
+            <rect x="12" y="56" width="36" height="22" rx="2" fill="var(--bg-paper)" stroke="var(--ink)" stroke-width="1.3"/>
+            <path d="M8 78h44" stroke="var(--ink)" stroke-width="1.3"/>
+            <rect x="72" y="56" width="36" height="22" rx="2" fill="var(--bg-paper)" stroke="var(--ink)" stroke-width="1.3"/>
+            <path d="M68 78h44" stroke="var(--ink)" stroke-width="1.3"/>
+            <path d="M19 64h14M19 69h20M79 64h14M79 69h20" stroke="var(--muted)" stroke-width="1.1"/>
+          </svg>
+        </div>
+      </div>
+    </article>
+    <% } %>
+
+    <section class="sheet list-sheet">
+      <div class="list-head">
+        <h2><%= isFirst ? '近期文章' : '更早的文章' %><small class="num">共 <%= site.posts.length %> 篇</small></h2>
+        <% if (isFirst && filters.length) { %>
+        <div class="filter-chips" role="group" aria-label="本頁分類快速篩選">
+          <button type="button" class="filter-btn on" data-filter-cat="all">全部</button>
+          <% filters.forEach((catName) => { %>
+            <button type="button" class="filter-btn" data-filter-cat="<%= catName %>"><%= catName %></button>
+          <% }) %>
+        </div>
+        <% } %>
+      </div>
+
+      <ul class="post-list">
+        <% rest.forEach((post) => { %>
+          <%- partial('_partial/post-row', { post }) %>
+        <% }) %>
+      </ul>
+      <p id="filter-empty" class="filter-empty" hidden>本頁沒有此分類文章，可點右側分類或翻至下一頁瀏覽。</p>
+
+      <%- partial('_partial/pager') %>
+    </section>
+  </div>
+
+  <aside class="col-side">
+    <%- partial('_partial/sidebar') %>
+  </aside>
+</div>

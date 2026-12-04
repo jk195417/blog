@@ -1,0 +1,113 @@
+<%
+  const loc = (theme.location_label || 'KAOHSIUNG · TAIWAN');
+  const totalPosts = site.posts.length;
+%>
+<section class="panorama-plate" aria-label="高雄海線家鄉天際線與閱讀光線切換">
+  <div class="panorama-bar">
+    <span class="panorama-loc num"><%= loc %> · <%= totalPosts %> 篇筆記</span>
+    <div class="mood-switch" role="group" aria-label="閱讀光線模式">
+      <button type="button" class="mood-btn" data-set-theme="morning" aria-pressed="true" title="晨間白灰美術館紙">
+        <span class="mood-ico" aria-hidden="true">☀</span><span>晨間</span>
+      </button>
+      <button type="button" class="mood-btn" data-set-theme="dusk" aria-pressed="false" title="海線黃昏微霞">
+        <span class="mood-ico" aria-hidden="true">◐</span><span>黃昏</span>
+      </button>
+      <button type="button" class="mood-btn" data-set-theme="night" aria-pressed="false" title="夜燈低對比深色">
+        <span class="mood-ico" aria-hidden="true">☾</span><span>夜燈</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Architectural Ligne Claire Skyline Elevation (Kaohsiung Ziguan Coast):
+       Zero text labels inside SVG; 3 spacious segments:
+       1) Harbor seawall, beacon, fishing boat & curved market roof (Left)
+       2) Modest 1980s Taiwanese chapel & village townhouses (Center)
+       3) Rolling mangroves, meandering creek & open farmland water tower (Right)
+       1.6px continuous outer profile contour + 0.85px interior detail linework + subtle warm amber glow. -->
+  <svg class="panorama-svg" viewBox="0 0 1100 124" preserveAspectRatio="xMidYMax slice" role="img" aria-hidden="true">
+    <!-- Subtle dusk twilight horizon band (visible softly in dusk mode, hidden in morning) -->
+    <rect class="sky-dusk-band" x="0" y="54" width="1100" height="70" />
+
+    <!-- Layer 1: Distant gentle Kaohsiung coastal hills (soft mist wash + fine 0.9px contour) -->
+    <path class="sky-hill-fill"
+      d="M 0 124 L 0 98 Q 130 96 220 94 Q 360 82 480 89 Q 610 95 740 86 Q 860 79 975 90 Q 1045 94 1100 89 L 1100 124 Z" />
+    <path class="sky-hill-line"
+      d="M 0 98 Q 130 96 220 94 Q 360 82 480 89 Q 610 95 740 86 Q 860 79 975 90 Q 1045 94 1100 89" />
+
+    <!-- Subtle tiny distant coastal birds (2 minimalist V-strokes) -->
+    <path class="sky-detail" d="M 122 40 Q 126 37 130 40 Q 134 37 138 40 M 804 44 Q 807 41.5 810 44 Q 813 41.5 816 44" />
+
+    <!-- Night-mode quiet stars (only visible in night mode) -->
+    <g class="sky-stars">
+      <circle cx="158" cy="26" r="1" />
+      <circle cx="318" cy="23" r="1.2" />
+      <circle cx="574" cy="28" r="1" />
+      <circle cx="748" cy="22" r="1.2" />
+      <circle cx="932" cy="27" r="1" />
+    </g>
+
+    <!-- Layer 2: Unified flat silhouette wash beneath the continuous skyline contour -->
+    <path class="sky-wash"
+      d="M 0 108
+         L 28 108 L 36 98 L 62 98 L 64 70 L 68 70 L 70 98 L 76 98 L 80 108
+         L 96 108 L 101 101 L 130 101 L 136 108
+         L 154 108 L 160 96 L 166 88 Q 208 75 252 86 L 258 96 L 264 108
+         L 292 108 L 292 88 L 328 88 L 328 83 L 362 83 L 362 108
+         L 388 108 L 388 70 L 408 70 L 408 56 L 428 48 L 448 56 L 448 70 L 468 70 L 468 108
+         L 490 108 L 490 84 L 522 84 L 534 78 L 548 84 L 578 84 L 578 90 L 604 90 L 604 108
+         L 656 108 Q 668 92 684 94 Q 698 84 716 91 Q 732 85 748 93 Q 764 87 780 95 Q 796 90 812 97 Q 824 96 836 106
+         L 946 106 L 950 78 L 947 78 L 947 64 L 971 64 L 971 78 L 968 78 L 972 106
+         L 992 106 L 992 92 L 1016 86 L 1040 92 L 1040 106
+         L 1100 106 L 1100 124 L 0 124 Z" />
+
+    <!-- Layer 3: ONE CONTINUOUS UNBROKEN OUTER PROFILE CONTOUR (1.6px Architectural Line) -->
+    <path class="sky-profile"
+      d="M 0 108
+         L 28 108 L 36 98 L 62 98 L 64 70 L 62 70 L 66 64 L 70 70 L 68 70 L 70 98 L 76 98 L 80 108
+         L 96 108 L 101 101 L 114 101 L 114 81 L 114 101 L 130 101 L 136 108
+         L 154 108 L 160 96 L 156 96 L 166 88 Q 208 75 256 87 L 252 96 L 258 96 L 264 108
+         L 292 108 L 292 88 L 328 88 L 328 83 L 362 83 L 362 108
+         L 388 108 L 388 70 L 408 70 L 408 56 L 428 48 L 428 30 M 422 36 L 434 36 M 428 48
+         L 448 56 L 448 70 L 468 70 L 468 108
+         L 490 108 L 490 84 L 522 84 L 534 78 L 548 84 L 578 84 L 578 90 L 604 90 L 604 108
+         L 656 108 Q 668 92 684 94 Q 698 84 716 91 Q 732 85 748 93 Q 764 87 780 95 Q 796 90 812 97 Q 824 96 836 106
+         L 946 106 L 950 78 L 947 78 L 947 65 Q 959 61 971 65 L 971 78 L 968 78 L 972 106
+         L 992 106 L 992 92 L 1016 86 L 1040 92 L 1040 106
+         L 1100 106" />
+
+    <!-- Layer 4: Fine Interior Architectural & Landscape Detail Linework (0.85px Secondary Line Weight) -->
+    <g class="sky-detail">
+      <!-- Sea horizon ripples & seawall coping -->
+      <path d="M 8 114 Q 24 112 40 114 M 84 114 Q 108 112 132 114 M 36 102 L 76 102" />
+      <!-- Fishing boat rigging stay & cabin -->
+      <path d="M 114 83 L 104 101 M 114 83 L 125 101 M 117 96 L 124 96 L 124 101" />
+      <!-- Fish market curved roof ribs & harbor columns -->
+      <path d="M 170 95 L 248 95 M 184 95 L 184 108 M 208 95 L 208 108 M 232 95 L 232 108 M 174 89 Q 208 80 242 89" />
+      <!-- Village utility pole, power wire & left townhouses -->
+      <path d="M 346 69 L 346 83 M 342 72 L 350 72 M 346 72 Q 368 79 388 74 M 292 95 L 362 95 M 302 96 L 302 102 M 314 96 L 314 102 M 338 90 L 348 90" />
+      <!-- Chapel architectural facade: stepped cornice, vertical sanctuary windows & entrance -->
+      <path d="M 408 70 L 448 70 M 397 80 L 397 92 M 459 80 L 459 92 M 418 76 L 418 94 M 428 74 L 428 94 M 438 76 L 438 94 M 420 108 L 420 99 L 436 99 L 436 108" />
+      <!-- Right village townhouses & quiet eave windows -->
+      <path d="M 490 96 L 604 96 M 500 91 L 510 91 M 500 100 L 510 100 M 530 90 L 538 90 M 552 90 L 562 90 M 586 96 L 586 102 M 595 96 L 595 102" />
+      <!-- Mangrove trunks & meandering creek ripples -->
+      <path d="M 684 108 L 684 100 M 716 108 L 716 97 M 748 108 L 748 99 M 780 108 L 780 100 M 828 113 Q 868 110 912 113 M 848 117 Q 884 115 918 117" />
+      <!-- Rural water tower lattice cross-bracing & open farmland furrow lines -->
+      <path d="M 950 78 L 968 78 M 949 88 L 969 88 M 948 97 L 970 97 M 950 78 L 969 97 M 968 78 L 949 97
+               M 1002 97 L 1010 97 L 1010 106 M 1020 97 L 1030 97
+               M 936 113 L 1088 113 M 960 118 L 1072 118" />
+    </g>
+
+    <!-- Layer 5: Restrained Warm Amber Micro-Glow Accents (<1% visual weight) -->
+    <g class="sky-glow-group">
+      <!-- Harbor breakwater beacon -->
+      <circle class="sky-glow-halo" cx="66" cy="64" r="5.5" />
+      <circle class="sky-glow-dot" cx="66" cy="64" r="2.1" />
+      <!-- Chapel warm sanctuary light -->
+      <circle class="sky-glow-halo" cx="428" cy="60" r="6" />
+      <rect class="sky-glow-dot" x="426.2" y="56.5" width="3.6" height="7" rx="1.6" />
+      <!-- One quiet village evening window -->
+      <circle class="sky-glow-halo" cx="557" cy="94" r="4.5" />
+      <rect class="sky-glow-dot" x="555" y="92.2" width="4" height="3.6" rx="0.8" />
+    </g>
+  </svg>
+</section>
