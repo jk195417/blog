@@ -33,6 +33,7 @@ quick_filters:
   - 理財
   - 軟體分享
 
+favicon_svg: /images/favicon.svg
 favicon: /images/favicon.png
 rss: /atom.xml
 
