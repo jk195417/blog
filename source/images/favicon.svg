@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Rounded pine badge: legible on both light and dark browser tabs -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#3B5F56"/>
+  <rect x="3.5" y="3.5" width="57" height="57" rx="12.5" fill="none" stroke="#4F776D" stroke-width="1.5"/>
+
+  <!-- Continuous coastal roofline (thickened cleanly for 16px tab legibility) -->
+  <path d="M 10 43 L 18 43 L 18 28 L 32 15.5 L 46 28 L 46 43 L 54 43"
+        fill="none" stroke="#F8F8F6" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Warm amber glowing window (<1% focal spark) -->
+  <rect x="26.5" y="29" width="11" height="12" rx="2.4" fill="#C49A6C"/>
+
+  <!-- Calm coastal horizon wave -->
+  <path d="M 13 51.5 Q 32 47.5 51 51.5"
+        fill="none" stroke="#B9CEC5" stroke-width="3" stroke-linecap="round"/>
+</svg>

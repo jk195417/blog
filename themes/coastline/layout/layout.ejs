@@ -29,7 +29,9 @@
   <meta property="og:site_name" content="<%= brand %>">
   <% if (cover) { %><meta property="og:image" content="<%= cover %>">
   <meta name="twitter:card" content="summary_large_image"><% } %>
-  <% if (theme.favicon) { %><link rel="icon" href="<%- url_for(theme.favicon) %>"><% } %>
+  <% if (theme.favicon_svg) { %><link rel="icon" type="image/svg+xml" href="<%- url_for(theme.favicon_svg) %>"><% } %>
+  <% if (theme.favicon) { %><link rel="icon" type="image/png" sizes="180x180" href="<%- url_for(theme.favicon) %>">
+  <link rel="apple-touch-icon" href="<%- url_for(theme.favicon) %>"><% } %>
   <% if (theme.rss) { %><link rel="alternate" type="application/atom+xml" title="<%= brand %>" href="<%- url_for(theme.rss) %>"><% } %>
   <script>(function(){try{var t=localStorage.getItem('coastline-theme');if(t==='morning'||t==='dusk'||t==='night')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
