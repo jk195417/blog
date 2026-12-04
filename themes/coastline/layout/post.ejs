@@ -1,0 +1,117 @@
+<%
+  const post = page;
+  const minutes = coast_read_minutes(post);
+  const schedule = post.toc !== false ? coast_schedule(post) : [];
+  const updated = coast_explicit_updated(post);
+  const cat = coast_cat_info(post);
+  const related = coast_related(post, 4);
+  const badgeText = post.badge || post.highlight || '';
+%>
+<div class="grid-2">
+  <div class="col-main">
+    <article class="sheet post-sheet">
+      <header class="post-head">
+        <div class="post-crumb">
+          <a href="<%- url_for('/') %>">首頁</a>
+          <% if (post.categories.length) { %>
+            <span>/</span>
+            <a class="cat-badge kind-<%= cat.kind %>" href="<%- url_for(post.categories.data[0].path) %>"><%= cat.name %></a>
+          <% } %>
+          <% if (badgeText) { %><span class="hl-pill"><%= badgeText %></span><% } %>
+        </div>
+        <h1><%= post.title %></h1>
+        <p class="post-meta">
+          <span><%= config.author %></span>
+          <time class="num" datetime="<%= post.date.toISOString() %>"><%= post.date.format('YYYY-MM-DD') %></time>
+          <% if (updated) { %><span class="num">更新於 <%= updated.format('YYYY-MM-DD') %></span><% } %>
+          <span class="num">約 <%= minutes %> 分鐘閱讀</span>
+        </p>
+        <% if (post.tags.length) { %>
+        <div class="post-tags">
+          <% post.tags.each((tag) => { %>
+            <a href="<%- url_for(tag.path) %>">#<%= tag.name %></a>
+          <% }) %>
+        </div>
+        <% } %>
+      </header>
+
+      <% if (schedule.length) { %>
+      <details class="mobile-toc">
+        <summary>
+          <span>本頁行程</span>
+          <span class="num">約 <%= minutes %> 分鐘 ▾</span>
+        </summary>
+        <ol class="toc-list">
+          <% schedule.forEach((s) => { %>
+            <li><a href="#<%= s.id %>" data-toc="<%= s.id %>"><span class="toc-time num"><%= s.time %></span><span><%= s.text %></span></a></li>
+          <% }) %>
+        </ol>
+      </details>
+      <% } %>
+
+      <div class="art">
+        <%- post.content %>
+      </div>
+    </article>
+
+    <nav class="around" aria-label="上一篇與下一篇">
+      <% if (post.prev) { %>
+        <a href="<%- url_for(post.prev.path) %>"><small>← 較新一篇</small><%= post.prev.title %></a>
+      <% } else { %><span></span><% } %>
+      <% if (post.next) { %>
+        <a class="r" href="<%- url_for(post.next.path) %>"><small>較舊一篇 →</small><%= post.next.title %></a>
+      <% } %>
+    </nav>
+
+    <% if (theme.disqus_shortname && post.comments !== false) { %>
+    <section class="sheet comments-sheet">
+      <h2 class="side-head"><span>留言討論</span></h2>
+      <div id="disqus_thread" data-shortname="<%= theme.disqus_shortname %>" data-url="<%= post.permalink %>" data-id="<%= post.disqusId || post.path %>">
+        <button type="button" class="load-comments">載入 Disqus 留言</button>
+      </div>
+    </section>
+    <% } %>
+  </div>
+
+  <aside class="col-side">
+    <% if (related.length) { %>
+    <section class="side-card">
+      <h2 class="side-head"><span>同分類文章</span><small><%= cat.name %></small></h2>
+      <ul class="related-list">
+        <% related.forEach((p) => { %>
+          <li>
+            <a href="<%- url_for(p.path) %>">
+              <span class="related-date num"><%= p.date.format('YYYY.MM.DD') %></span>
+              <span><%= p.title %></span>
+            </a>
+          </li>
+        <% }) %>
+      </ul>
+    </section>
+    <% } %>
+
+    <% if (schedule.length) { %>
+    <section class="side-card accent-top sticky-box desktop-toc">
+      <h2 class="side-head"><span>本頁行程</span><small class="num">約 <%= minutes %> 分鐘</small></h2>
+      <ol class="toc-list">
+        <% schedule.forEach((s) => { %>
+          <li><a href="#<%= s.id %>" data-toc="<%= s.id %>"><span class="toc-time num"><%= s.time %></span><span><%= s.text %></span></a></li>
+        <% }) %>
+      </ol>
+      <div class="read-progress">
+        <div class="read-progress-meta">
+          <span>閱讀進度</span>
+          <span class="num" data-read-progress-text>0%</span>
+        </div>
+        <div class="read-progress-track">
+          <div class="read-progress-fill" data-read-progress-fill></div>
+        </div>
+      </div>
+    </section>
+    <% } %>
+
+    <% if (!schedule.length) { %>
+      <%- partial('_partial/sidebar') %>
+    <% } %>
+  </aside>
+</div>

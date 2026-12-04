@@ -1,13 +1,14 @@
 # Hong Xin's Blog
 
 部落格用 [hexo](https://github.com/hexojs/hexo) 搭建
-主題是放在 repo 裡的自製主題「日曆紙」（`themes/calendar`）：
+主題是放在 repo 裡的自製主題「小鎮海線書頁」（`themes/coastline`）：
 
-- 首頁是最新一篇的日曆頁，其他文章是撕下來的舊頁；側邊月曆用圓點標出有發文的日子
-- 文章 front-matter 可以加 `yi`（宜）和 `ji`（忌），各寫一句重點與提醒，不寫就不顯示
-- 文章頁側邊的「本頁行程」是目錄，標出每一節大約從第幾分鐘開始讀
-- 只有 front-matter 寫了 `updated:` 才會顯示更新日期
-- 主題設定在 `themes/calendar/_config.yml`，站台自己的覆寫放在 `_config.calendar.yml`
+- 中性白灰美術館紙（`#EFEFED` / `#F8F8F6`）× 低飽和松青（`#3B5F56`）× 克制暖琥珀 Highlight（`#9A673D` / `#F3ECE3`），支援「晨間／黃昏／夜燈」三態切換
+- 首頁頂部採建築清線風格（Architectural Ligne Claire）連續外輪廓 SVG 描繪高雄海線家鄉天際線，搭配 2D 票根頭版卡、分類微圖示與年份站牌路線
+- 文章頁側邊（行動版改為頂部收合）的「本頁行程」目錄標示每節起始閱讀時間與閱讀進度，程式碼區塊採淺紙底礦物墨水高亮
+- 內建純靜態 `/search/` 站內即時搜尋（由 `/search.json` 驅動）
+- 文章 front-matter 可選填 `badge:`（暖琥珀重點標記，不寫不顯示），只有明寫 `updated:` 才會顯示更新日期
+- 主題設定在 `themes/coastline/_config.yml`，站台自己的覆寫放在 `_config.coastline.yml`
 部屬於 Github Pages 上：<https://blog.yang-hong-xin.com>
 
 ## Usage

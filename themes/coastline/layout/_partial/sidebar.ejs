@@ -1,0 +1,56 @@
+<%
+  const authorCfg = theme.author || {};
+  const avatarUrl = coast_avatar_url(authorCfg, 128);
+  const years = coast_years();
+  const activeCat = is_category() ? page.category : '';
+  const activeYear = page.year ? String(page.year) : '';
+%>
+<section class="side-card accent-top">
+  <h2 class="side-head"><span>關於作者</span></h2>
+  <div class="author-row">
+    <% if (avatarUrl) { %>
+      <img class="author-avatar" src="<%- avatarUrl %>" alt="<%= authorCfg.name || config.author %>" width="44" height="44" loading="lazy" decoding="async">
+    <% } else { %>
+      <div class="author-seal" aria-hidden="true"><%= authorCfg.seal || '昕' %></div>
+    <% } %>
+    <div>
+      <div class="author-name"><%= authorCfg.name || config.author %></div>
+      <% if (authorCfg.en) { %><div class="author-en"><%= authorCfg.en %></div><% } %>
+    </div>
+  </div>
+  <% if (authorCfg.bio) { %><p class="author-bio"><%= authorCfg.bio %></p><% } %>
+  <form class="search-box" action="<%- url_for('/search/') %>" method="get" role="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+    </svg>
+    <input type="search" name="q" placeholder="搜尋站內 <%= site.posts.length %> 篇文章…" aria-label="搜尋站內文章">
+  </form>
+</section>
+
+<section class="side-card">
+  <h2 class="side-head"><span>文章分類</span><small class="num"><%= site.categories.filter((c) => c.length).length %> 類</small></h2>
+  <ul class="cat-list">
+    <% site.categories.sort('-length').each((cat) => { if (!cat.length) return; %>
+      <li>
+        <a href="<%- url_for(cat.path) %>"<%- activeCat === cat.name ? ' class="on"' : '' %>>
+          <span><%= cat.name %></span>
+          <span class="num"><%= cat.length %></span>
+        </a>
+      </li>
+    <% }) %>
+  </ul>
+</section>
+
+<section class="side-card">
+  <h2 class="side-head"><span>年份路線</span><small class="num"><%= site.posts.length %> 篇</small></h2>
+  <ul class="station-rail">
+    <% years.forEach((item) => { %>
+      <li>
+        <a href="<%- url_for(config.archive_dir + '/' + item.year + '/') %>"<%- activeYear === item.year ? ' class="on"' : '' %>>
+          <span class="num"><%= item.year %></span>
+          <span class="station-count num"><%= item.count %> 篇</span>
+        </a>
+      </li>
+    <% }) %>
+  </ul>
+</section>

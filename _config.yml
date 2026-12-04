@@ -59,7 +59,7 @@ feed:
   icon: images/icon.png
   autodiscovery: true
   template: null
-theme: calendar
+theme: coastline
 deploy:
   type: git
   repo: git@github.com:jk195417/blog.git

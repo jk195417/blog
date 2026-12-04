@@ -1,0 +1,24 @@
+<div class="grid-2">
+  <div class="col-main">
+    <header class="sheet page-banner">
+      <span class="page-kicker">SEARCH</span>
+      <h1>站內搜尋</h1>
+      <p>依文章標題、摘要、分類、標籤或年份即時檢索全部 <%= site.posts.length %> 篇筆記。</p>
+      <div class="search-box search-page-input">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+        </svg>
+        <input id="coast-search-input" type="search" data-index-url="<%- url_for('/search.json') %>" placeholder="輸入關鍵字（例如：報稅、SSOT、Docker、2026）…" autocomplete="off" autofocus>
+      </div>
+    </header>
+
+    <section class="sheet list-sheet">
+      <p id="coast-search-status" class="search-status">正在載入站內索引…</p>
+      <ul id="coast-search-results" class="post-list"></ul>
+    </section>
+  </div>
+
+  <aside class="col-side">
+    <%- partial('_partial/sidebar') %>
+  </aside>
+</div>
