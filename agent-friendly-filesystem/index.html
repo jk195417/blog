@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="morning">
+<head><!-- hexo injector head_begin start --><!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MJH8GKCK');</script>
+<!-- End Google Tag Manager --><!-- hexo injector head_begin end -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>讓 AI Agent 看懂你的資料夾：從結構到 AGENTS.md 的五層遞進整理法｜楊竑昕的部落格</title>
+  <meta name="description" content="前一篇聊了多台電腦、多種 AI 工具怎麼共用同一份設定 [1]，解決的是「工具設定」的同步問題。接著很快就會碰到下一個日常考題：當你想把 AI Agent 放進個人雲端硬碟（如 OneDrive、Google Drive）或團隊共用資料夾，請它整理檔案、歸檔帳單、準備定期文件時，資料夾本身該怎麼設計，AI 才不會迷路或">
+  <meta name="author" content="楊竑昕">
+  <link rel="canonical" href="https://blog.yang-hong-xin.com/agent-friendly-filesystem/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="讓 AI Agent 看懂你的資料夾：從結構到 AGENTS.md 的五層遞進整理法">
+  <meta property="og:description" content="前一篇聊了多台電腦、多種 AI 工具怎麼共用同一份設定 [1]，解決的是「工具設定」的同步問題。接著很快就會碰到下一個日常考題：當你想把 AI Agent 放進個人雲端硬碟（如 OneDrive、Google Drive）或團隊共用資料夾，請它整理檔案、歸檔帳單、準備定期文件時，資料夾本身該怎麼設計，AI 才不會迷路或">
+  <meta property="og:url" content="https://blog.yang-hong-xin.com/agent-friendly-filesystem/">
+  <meta property="og:site_name" content="楊竑昕的部落格">
+  <meta property="og:image" content="https://blog.yang-hong-xin.com/agent-friendly-filesystem/cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="180x180" href="/images/favicon.png">
+  <link rel="apple-touch-icon" href="/images/favicon.png">
+  <link rel="alternate" type="application/atom+xml" title="楊竑昕的部落格" href="/atom.xml">
+  <script>(function(){try{var t=localStorage.getItem('coastline-theme');if(t==='morning'||t==='dusk'||t==='night')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap">
+  
+<link rel="stylesheet" href="/css/coastline.css">
+
+<meta name="generator" content="Hexo 8.1.2"></head>
+<body><!-- hexo injector body_begin start --><!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MJH8GKCK"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) --><!-- hexo injector body_begin end -->
+  <a class="skip" href="#main">跳到內容</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="/">
+        <!-- Minimal 2D coastal gable & horizon emblem -->
+        <svg class="brand-mark" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M 2 20 L 7 20 L 7 12 L 13 6.5 L 19 12 L 19 20 L 24 20" />
+          <path d="M 10.5 20 L 10.5 15 L 15.5 15 L 15.5 20" stroke-width="1.2" />
+          <path d="M 3 23.2 Q 13 21.8 23 23.2" stroke-width="1.1" opacity="0.7" />
+        </svg>
+        <span class="brand-title">楊竑昕的部落格</span>
+        <span class="brand-en">Hong Xin&#39;s Blog</span>
+      </a>
+      <nav class="site-nav" aria-label="主選單">
+        
+          <a href="/">首頁</a>
+        
+          <a href="/categories/">分類</a>
+        
+          <a href="/tags/">標籤</a>
+        
+          <a href="/archives/">封存</a>
+        
+          <a href="/search/">搜尋</a>
+        
+          <a target="_blank" href="https://yang-hong-xin.com/me" rel="noopener">關於</a>
+        
+      </nav>
+      
+      <div class="header-mood" role="group" aria-label="閱讀光線模式">
+        <button type="button" class="mood-btn" data-set-theme="morning" aria-pressed="true" title="晨間"><span class="mood-ico" aria-hidden="true">☀</span></button>
+        <button type="button" class="mood-btn" data-set-theme="dusk" aria-pressed="false" title="黃昏"><span class="mood-ico" aria-hidden="true">◐</span></button>
+        <button type="button" class="mood-btn" data-set-theme="night" aria-pressed="false" title="夜燈"><span class="mood-ico" aria-hidden="true">☾</span></button>
+      </div>
+      
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+    
+<div class="grid-2">
+  <div class="col-main">
+    <article class="sheet post-sheet">
+      <header class="post-head">
+        <div class="post-crumb">
+          <a href="/">首頁</a>
+          
+            <span>/</span>
+            <a class="cat-badge kind-tech" href="/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/">技術文章</a>
+          
+          
+        </div>
+        <h1>讓 AI Agent 看懂你的資料夾：從結構到 AGENTS.md 的五層遞進整理法</h1>
+        <p class="post-meta">
+          <span>楊竑昕</span>
+          <time class="num" datetime="2026-12-08T13:05:00.000Z">2026-12-08</time>
+          
+          <span class="num">約 7 分鐘閱讀</span>
+        </p>
+        
+        <div class="post-tags">
+          
+            <a href="/tags/AI/">#AI</a>
+          
+            <a href="/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B/">#工作流程</a>
+          
+        </div>
+        
+      </header>
+
+      
+      <details class="mobile-toc">
+        <summary>
+          <span>本頁行程</span>
+          <span class="num">約 7 分鐘 ▾</span>
+        </summary>
+        <ol class="toc-list">
+          
+            <li><a href="#一、為什麼要「按需遞進」？" data-toc="一、為什麼要「按需遞進」？"><span class="toc-time num">00:41</span><span>一、為什麼要「按需遞進」？</span></a></li>
+          
+            <li><a href="#二、五層遞進架構" data-toc="二、五層遞進架構"><span class="toc-time num">01:10</span><span>二、五層遞進架構</span></a></li>
+          
+            <li><a href="#三、15-分鐘最小可行版：從零開始" data-toc="三、15-分鐘最小可行版：從零開始"><span class="toc-time num">05:10</span><span>三、15 分鐘最小可行版：從零開始</span></a></li>
+          
+            <li><a href="#結語" data-toc="結語"><span class="toc-time num">06:22</span><span>結語</span></a></li>
+          
+            <li><a href="#參考資料" data-toc="參考資料"><span class="toc-time num">06:36</span><span>參考資料</span></a></li>
+          
+        </ol>
+      </details>
+      
+
+      <div class="art">
+        <p>前一篇聊了<a href="/single-source-of-truth-for-ai-agent-configs/">多台電腦、多種 AI 工具怎麼共用同一份設定</a> [1]，解決的是「工具設定」的同步問題。接著很快就會碰到下一個日常考題：<strong>當你想把 AI Agent 放進個人雲端硬碟（如 OneDrive、Google Drive）或團隊共用資料夾，請它整理檔案、歸檔帳單、準備定期文件時，資料夾本身該怎麼設計，AI 才不會迷路或誤刪誤改？</strong></p>
+<p>一開始最容易掉進兩個直覺陷阱：幫整顆硬碟寫一份超詳細的總說明書，或是建一份全硬碟總索引。實戰幾週就會發現，這兩樣東西不只很快過期，還會把 AI 的上下文（Context）塞爆。</p>
+<p>這篇整理我在個人 OneDrive、家庭共用資料夾與教會文件庫實戰收斂出的做法：<strong>漸進揭露（Progressive Disclosure）＋ 單一事實來源（SSOT）</strong>——讓資料夾自己會說話，AI 走到哪一層，才讀那一層需要的規則、說明與清冊。</p>
+<span id="more"></span>
+
+<h2 id="一、為什麼要「按需遞進」？"><a href="#一、為什麼要「按需遞進」？" class="headerlink" title="一、為什麼要「按需遞進」？"></a>一、為什麼要「按需遞進」？</h2><p>AI Agent 擅長讀檔、比對、歸檔與跑固定流程，但有兩個天生限制：</p>
+<ol>
+<li><strong>每次開啟都像新同事</strong>：它不知道你的命名慣例、哪些資料夾碰不得、哪份檔案才是正本。</li>
+<li><strong>上下文視窗（Context Window）有限且昂貴</strong>：讓 AI 每次掃整顆硬碟，或塞進五百行總規則，不只拖慢速度，無關資訊還會稀釋注意力、拉高誤判率。</li>
+</ol>
+<p>解法是<strong>按需遞進（Progressive Layering）</strong>：從最輕量的結構起步，前一層遇到痛點才往上疊加下一層。<strong>大多數資料夾停在第 0 層或第 1 層就夠了</strong>，不必每個資料夾都上全套。</p>
+<h2 id="二、五層遞進架構"><a href="#二、五層遞進架構" class="headerlink" title="二、五層遞進架構"></a>二、五層遞進架構</h2><img src="/agent-friendly-filesystem/five-layers.png" class="" title="五層遞進架構：按需往上加，多數資料夾停在第 0～1 層就夠">
+
+<table>
+<thead>
+<tr>
+<th>層級</th>
+<th>檔案／機制</th>
+<th>讀者</th>
+<th>解決的問題</th>
+<th>何時需要加</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>第 0 層</strong></td>
+<td><strong>PARA 結構與命名</strong></td>
+<td>人與 AI</td>
+<td>光看目錄與檔名就能懂 80%</td>
+<td><strong>所有資料夾（必備骨架）</strong></td>
+</tr>
+<tr>
+<td><strong>第 1 層</strong></td>
+<td><strong>分層 <code>AGENTS.md</code></strong></td>
+<td><strong>AI Agent</strong></td>
+<td>地圖、命名慣例、作業步驟、護欄</td>
+<td>根目錄必放；子層有特殊規則再加</td>
+</tr>
+<tr>
+<td><strong>第 2 層</strong></td>
+<td><strong><code>README.md</code></strong></td>
+<td><strong>人</strong></td>
+<td>背景脈絡、歷史慣例、交接說明</td>
+<td><strong>多人共用</strong>或需長期交接</td>
+</tr>
+<tr>
+<td><strong>第 3 層</strong></td>
+<td><strong><code>manifest.csv</code> &#x2F; <code>INDEX.csv</code></strong></td>
+<td><strong>程式與 AI</strong></td>
+<td>追蹤來源與雜湊，或一列定位上期紀錄</td>
+<td>大量同類檔案（對帳單、定期會議）</td>
+</tr>
+<tr>
+<td><strong>第 4 層</strong></td>
+<td><strong><code>現況.md</code> ＋ 外部正本</strong></td>
+<td>人與 AI</td>
+<td>區分「穩定的規則」與「常變的狀態」</td>
+<td>長期變動的複雜主題（如財務、專案）</td>
+</tr>
+</tbody></table>
+<h3 id="第-0-層：骨架——可預測的結構與命名"><a href="#第-0-層：骨架——可預測的結構與命名" class="headerlink" title="第 0 層：骨架——可預測的結構與命名"></a>第 0 層：骨架——可預測的結構與命名</h3><p>寫任何說明檔之前，先把檔案放對地方、取好名字，AI 光靠列目錄和搜尋就能答對八成。</p>
+<ul>
+<li><strong>依用途與活躍度分類（PARA）</strong> [2]：區分長期責任領域（Areas，如 <code>_財務</code>、<code>_職涯</code>）、有起訖的事件（Projects，如 <code>2026-03-08 活動名稱</code>）、已結束封存（Archive，<code>封存\</code>）與暫存收件匣（Inbox，<code>收件匣\</code>）。檔案放在「下次去哪找它」的位置，而不是「它從哪來」。</li>
+<li><strong>日期命名與原檔不可變</strong>：新檔與新事件以文件本身的日期開頭（<code>YYYY-MM-DD 主題</code> 或 <code>YYYY-MM</code>），不用下載或修改日；<strong>不批次改舊檔名</strong>，也<strong>不改程式產生的檔名</strong>。對帳單、發票、合約、原始素材等證據<strong>只增不改（Append-only）</strong>，解密或編輯一律在旁邊另存副本。</li>
+</ul>
+<h3 id="第-1-層：分層-AGENTS-md——走到哪、讀到哪"><a href="#第-1-層：分層-AGENTS-md——走到哪、讀到哪" class="headerlink" title="第 1 層：分層 AGENTS.md——走到哪、讀到哪"></a>第 1 層：分層 <code>AGENTS.md</code>——走到哪、讀到哪</h3><p>這是整套方法的核心 [3]，運作方式就像「總部手冊 → 部門手冊 → 專案 SOP」：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line">OneDrive/</span><br><span class="line">├── AGENTS.md                 ← 根目錄總地圖（20～30 行以內）</span><br><span class="line">├── 文件/</span><br><span class="line">│   └── _財務/</span><br><span class="line">│       ├── AGENTS.md         ← 財務規則與事件同步對照表</span><br><span class="line">│       └── 現況.md           ← 帶日期的狀態快照</span><br><span class="line">└── 捷徑/</span><br><span class="line">    ├── AGENTS.md             ← 共用資料夾操作邊界（避免同步卡死）</span><br><span class="line">    └── 家庭共用/</span><br><span class="line">        ├── AGENTS.md         ← 共用資料夾地圖與命名約定</span><br><span class="line">        └── 汽車/</span><br><span class="line">            └── AGENTS.md     ← 子主題的記帳與歸檔規則</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li><strong>根目錄保持精簡（20～30 行以內）</strong>：只寫第一層地圖、通用命名規則與硬碟級護欄（例如：他人分享的共用捷徑避免大規模搬移或刪除，以免雲端同步卡死）。</li>
+<li><strong>子層按需覆蓋</strong>：子資料夾有特殊規則才放自己的 <code>AGENTS.md</code>，並以子層為準，不把細節全塞回根目錄。</li>
+<li><strong>三個實戰踩坑後的關鍵設計</strong>：<ol>
+<li><strong>只用 <code>AGENTS.md</code>，不混放 <code>CLAUDE.md</code></strong>：Claude Code 預設採 fallback 而非合併 [4]，只要上層出現 <code>CLAUDE.md</code>，底下所有 <code>AGENTS.md</code> 都會被略過。統一檔名才能跨工具穩定生效。</li>
+<li><strong>全域入口補一句「沿途讀取」</strong>：各工具在無 <code>.git</code> 目錄下的上層繼承行為不一 [1]，在全域規則加上「在 OneDrive 的資料夾工作時，先讀從該資料夾到 OneDrive 根目錄的每份 <code>AGENTS.md</code>」，就能由外而內載入完整脈絡，又不會誤讀隔壁無關資料夾。</li>
+<li><strong>指標，而非複製（Pointers, not copies）</strong>：通用歸檔方法（如比對 SHA-256 去重、刪除一律進資源回收筒）抽成共用 Skill [5]，資料夾裡的 <code>AGENTS.md</code> 只留這個目錄特有的地圖與例外。</li>
+</ol>
+</li>
+</ul>
+<h3 id="第-2-層：README-md——人與-AI-分工"><a href="#第-2-層：README-md——人與-AI-分工" class="headerlink" title="第 2 層：README.md——人與 AI 分工"></a>第 2 層：<code>README.md</code>——人與 AI 分工</h3><p>把給人看和給 AI 看的說明混在一起，通常對 AI 太囉嗦、對人又太生硬。</p>
+<ul>
+<li><strong>個人資料夾</strong>：留 <code>AGENTS.md</code> 即可，不必寫 <code>README.md</code>。</li>
+<li><strong>多人共用或交接資料夾</strong>：兩者並存、各司其職。<code>README.md</code> 寫給人看（背景脈絡、部門對應、歷史慣例、目錄範例樹）；<code>AGENTS.md</code> 寫給 AI 看（短、命令式作業步驟、易錯點與護欄，例如寄信前先確認、缺漏標 <code>〔待補〕</code> 不猜測），開頭加一句「開工前先讀同層 <code>README.md</code>」就好，<strong>絕不兩邊重抄</strong>。</li>
+</ul>
+<h3 id="第-3-層：manifest-csv-與-INDEX-csv——檔名不夠用才加清冊"><a href="#第-3-層：manifest-csv-與-INDEX-csv——檔名不夠用才加清冊" class="headerlink" title="第 3 層：manifest.csv 與 INDEX.csv——檔名不夠用才加清冊"></a>第 3 層：<code>manifest.csv</code> 與 <code>INDEX.csv</code>——檔名不夠用才加清冊</h3><p><strong>反模式警告</strong>：不要建全硬碟總索引——作業系統與 AI 本身就會搜尋，總索引一漏更新就成了誤導 AI 的過時垃圾。只在兩種情境下，於<strong>該子資料夾內</strong>維護結構化 CSV：</p>
+<ol>
+<li><strong><code>manifest.csv</code>（程式自動寫入的檔案庫）</strong>：例如腳本自動抓取的銀行對帳單、券商確認單。每存一檔就寫一列（來源、日期、原始檔名、SHA-256 雜湊）。<code>manifest.csv</code> 即是<strong>單一事實來源（SSOT）</strong>——分類靠清冊，不手動搬動程式產檔；給人瀏覽的 Excel 索引由它自動生成，<strong>絕不手改衍生表</strong>。</li>
+<li><strong><code>INDEX.csv</code>（高頻重複產出的紀錄庫）</strong>：例如每月例會議程與議事錄、定期專案報告。一筆一列（年份、期數、日期、資料夾、檔案齊全度、備註），讓 AI 讀最後一列就掌握上期編號、範本位置與寫法，不必翻遍十幾個資料夾。</li>
+</ol>
+<h3 id="第-4-層：現況-md-＋-外部正本——把常變狀態抽離規則"><a href="#第-4-層：現況-md-＋-外部正本——把常變狀態抽離規則" class="headerlink" title="第 4 層：現況.md ＋ 外部正本——把常變狀態抽離規則"></a>第 4 層：<code>現況.md</code> ＋ 外部正本——把常變狀態抽離規則</h3><p>面對長期運作的複雜主題（如家庭財務、長期專案），把最新數字、進度與待辦塞進 <code>AGENTS.md</code>，很快就會讓規則檔發胖又過期：</p>
+<ul>
+<li><strong><code>AGENTS.md</code></strong>：只放相對穩定的規則、護欄，以及「什麼事件發生時要同步更新哪裡」的對照表。</li>
+<li><strong><code>現況.md</code></strong>：放帶日期的快照與近期決定，讓 AI 接手時一眼掌握現況，不必重算或猜測。</li>
+<li><strong>外部系統（如 Notion）</strong>：承接跨裝置常查的待辦與知識正本，並明確約定哪裡是正本、其餘地方只留指標。</li>
+</ul>
+<h2 id="三、15-分鐘最小可行版：從零開始"><a href="#三、15-分鐘最小可行版：從零開始" class="headerlink" title="三、15 分鐘最小可行版：從零開始"></a>三、15 分鐘最小可行版：從零開始</h2><p>不用趁週末把硬碟大掃除，照四個步驟就能馬上啟用：</p>
+<ol>
+<li><strong>在 AI 工具全域規則加一行</strong>：<blockquote>
+<p>在 OneDrive 的資料夾工作時，先讀從該資料夾到 OneDrive 根目錄的每份 <code>AGENTS.md</code>。</p>
+</blockquote>
+</li>
+<li><strong>讓 AI 起草根目錄 <code>AGENTS.md</code></strong>：打開雲端硬碟根目錄，直接貼上這段 Prompt：</li>
+</ol>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">請幫我掃描我 OneDrive 根目錄的第一層資料夾（只要看資料夾名稱就好，不要下載雲端檔案，也不要修改任何檔案），然後幫我起草一份 20～30 行以內的根目錄 `AGENTS.md`。</span><br><span class="line"></span><br><span class="line">內容只要包含：</span><br><span class="line">1. 第一層資料夾的地圖（表格：位置、角色）</span><br><span class="line">2. 命名原則（新檔與新資料夾用 `YYYY-MM-DD 主題`，舊檔不批次改名、程式產生的檔名不動）</span><br><span class="line">3. 安全邊界（刪除走資源回收筒；共用資料夾捷徑不要大規模搬移或刪除）</span><br><span class="line">4. 聲明：規則檔一律用 `AGENTS.md`，不要在裡面新增 `CLAUDE.md`；子資料夾有自己的 `AGENTS.md` 時以子資料夾為準。</span><br><span class="line"></span><br><span class="line">起草完先給我看，確認後我再讓你存檔。</span><br></pre></td></tr></table></figure>
+
+<ol start="3">
+<li><strong>確認「檔案隨選」設定</strong>：若雲端硬碟開啟檔案隨選（Files On-Demand），把 <code>AGENTS.md</code> 設為「永遠保留在此裝置」，避免工具掃描漏讀 [1]。</li>
+<li><strong>用痛點驅動慢慢長大</strong>：日常請 AI 整理資料夾時，只要發現自己多解釋了一次命名規則或操作地雷，就順手叫 AI 補進該資料夾的 <code>AGENTS.md</code>。幾週下來，整顆硬碟就會自然長成 AI 一看就懂的檔案系統。</li>
+</ol>
+<h2 id="結語"><a href="#結語" class="headerlink" title="結語"></a>結語</h2><p>把檔案系統整理給 AI 看，和寫好軟體架構其實同一件事：<strong>不做過度設計，先把邊界、正本與命名訂清楚，讓每一層只在真正需要時長出來。</strong> 從一份 20 行的根目錄 <code>AGENTS.md</code> 開始，剩下的交給日常痛點慢慢演化就好。</p>
+<h2 id="參考資料"><a href="#參考資料" class="headerlink" title="參考資料"></a>參考資料</h2><ol>
+<li><a href="/single-source-of-truth-for-ai-agent-configs/">多台電腦、多種 AI 工具怎麼共用同一份設定？我的單一事實來源（SSOT）架構</a></li>
+<li><a target="_blank" rel="noopener" href="https://fortelabs.com/blog/para/">The PARA Method: The Simple System for Organizing Your Digital Life in Seconds（Forte Labs）</a></li>
+<li><a target="_blank" rel="noopener" href="https://agents.md/">AGENTS.md Open Standard</a></li>
+<li><a target="_blank" rel="noopener" href="https://code.claude.com/docs/en/memory">Manage Claude’s memory（Claude Code Docs）</a></li>
+<li><a target="_blank" rel="noopener" href="https://agentskills.io/">Agent Skills Specification</a></li>
+</ol>
+
+      </div>
+    </article>
+
+    <nav class="around" aria-label="上一篇與下一篇">
+      <span></span>
+      
+        <a class="r" href="/single-source-of-truth-for-ai-agent-configs/"><small>較舊一篇 →</small>多台電腦、多種 AI 工具怎麼共用同一份設定？我的單一事實來源（SSOT）架構</a>
+      
+    </nav>
+
+    
+    <section class="sheet comments-sheet">
+      <h2 class="side-head"><span>留言討論</span></h2>
+      <div id="disqus_thread" data-shortname="yang-hong-xin" data-url="https://blog.yang-hong-xin.com/agent-friendly-filesystem/" data-id="agent-friendly-filesystem/">
+        <button type="button" class="load-comments">載入 Disqus 留言</button>
+      </div>
+    </section>
+    
+  </div>
+
+  <aside class="col-side">
+    
+    <section class="side-card">
+      <h2 class="side-head"><span>同分類文章</span><small>技術文章</small></h2>
+      <ul class="related-list">
+        
+          <li>
+            <a href="/single-source-of-truth-for-ai-agent-configs/">
+              <span class="related-date num">2026.11.29</span>
+              <span>多台電腦、多種 AI 工具怎麼共用同一份設定？我的單一事實來源（SSOT）架構</span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/make-your-open-source-projects-professional-with-good-documentation/">
+              <span class="related-date num">2021.07.22</span>
+              <span>為你的開源專案加些文件 讓它看起來很專業吧</span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/unite-your-angular-coding-style-with-teammates-by-vscode-and-eslint-and-prettier/">
+              <span class="related-date num">2021.07.21</span>
+              <span>Unite Your Angular Coding Style With Teammates By Visual Studio Code &amp; ESLint &amp; Prettier</span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/use-finite-state-machine-to-manage-state/">
+              <span class="related-date num">2021.07.03</span>
+              <span>Use Finite-state Machine to manage state</span>
+            </a>
+          </li>
+        
+      </ul>
+    </section>
+    
+
+    
+    <section class="side-card accent-top sticky-box desktop-toc">
+      <h2 class="side-head"><span>本頁行程</span><small class="num">約 7 分鐘</small></h2>
+      <ol class="toc-list">
+        
+          <li><a href="#一、為什麼要「按需遞進」？" data-toc="一、為什麼要「按需遞進」？"><span class="toc-time num">00:41</span><span>一、為什麼要「按需遞進」？</span></a></li>
+        
+          <li><a href="#二、五層遞進架構" data-toc="二、五層遞進架構"><span class="toc-time num">01:10</span><span>二、五層遞進架構</span></a></li>
+        
+          <li><a href="#三、15-分鐘最小可行版：從零開始" data-toc="三、15-分鐘最小可行版：從零開始"><span class="toc-time num">05:10</span><span>三、15 分鐘最小可行版：從零開始</span></a></li>
+        
+          <li><a href="#結語" data-toc="結語"><span class="toc-time num">06:22</span><span>結語</span></a></li>
+        
+          <li><a href="#參考資料" data-toc="參考資料"><span class="toc-time num">06:36</span><span>參考資料</span></a></li>
+        
+      </ol>
+      <div class="read-progress">
+        <div class="read-progress-meta">
+          <span>閱讀進度</span>
+          <span class="num" data-read-progress-text>0%</span>
+        </div>
+        <div class="read-progress-track">
+          <div class="read-progress-fill" data-read-progress-fill></div>
+        </div>
+      </div>
+    </section>
+    
+
+    
+  </aside>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    
+    <blockquote class="footer-quote">
+      <p>“Kindness is costless but also priceless.”</p>
+      <cite>— Warren Buffett</cite>
+    </blockquote>
+    
+    <div class="footer-meta">
+      <span>© 2018–2026 楊竑昕 · <span class="num">KAOHSIUNG, TAIWAN</span></span>
+      <div class="footer-links">
+        <a target="_blank" href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>
+        <a href="/atom.xml">RSS</a>
+        <a target="_blank" href="https://github.com/jk195417/blog" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+  
+<script src="/js/coastline.js"></script>
+
+</body>
+</html>

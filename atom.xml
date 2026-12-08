@@ -11,7 +11,25 @@
   <rights>All rights reserved 2026, 楊竑昕</rights>
   <subtitle>楊竑昕的部落格</subtitle>
   <title>Hong Xin's Blog</title>
-  <updated>2026-12-04T13:29:18.795Z</updated>
+  <updated>2026-12-08T14:59:09.459Z</updated>
+  <entry>
+    <author>
+      <name>楊竑昕</name>
+    </author>
+    <category term="技術文章" scheme="https://blog.yang-hong-xin.com/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/"/>
+    <category term="AI" scheme="https://blog.yang-hong-xin.com/tags/AI/"/>
+    <category term="工作流程" scheme="https://blog.yang-hong-xin.com/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B/"/>
+    <id>https://blog.yang-hong-xin.com/agent-friendly-filesystem/</id>
+    <link href="https://blog.yang-hong-xin.com/agent-friendly-filesystem/"/>
+    <published>2026-12-08T13:05:00.000Z</published>
+    <summary>
+      <![CDATA[<p>前一篇聊了<a href="/single-source-of-truth-for-ai-agent-configs/">多台電腦、多種 AI 工具怎麼共用同一份設定</a> [1]，解決的是「工具設定」的同步問題。接著很快就會碰到下一個日常考題：<strong>當你想把 AI Agent 放進個人雲端硬碟（如 OneDrive、Google Drive）或團隊共用資料夾，請它整理檔案、歸檔帳單、準備定期文件時，資料夾本身該怎麼設計，AI 才不會迷路或誤刪誤改？</strong></p>
+<p>一開始最容易掉進兩個直覺陷阱：幫整顆硬碟寫一份超詳細的總說明書，或是建一份全硬碟總索引。實戰幾週就會發現，這兩樣東西不只很快過期，還會把 AI 的上下文（Context）塞爆。</p>
+<p>這篇整理我在個人 OneDrive、家庭共用資料夾與教會文件庫實戰收斂出的做法：<strong>漸進揭露（Progressive Disclosure）＋ 單一事實來源（SSOT）</strong>——讓資料夾自己會說話，AI 走到哪一層，才讀那一層需要的規則、說明與清冊。</p>]]>
+    </summary>
+    <title>讓 AI Agent 看懂你的資料夾：從結構到 AGENTS.md 的五層遞進整理法</title>
+    <updated>2026-12-08T14:59:09.459Z</updated>
+  </entry>
   <entry>
     <author>
       <name>楊竑昕</name>
@@ -28,7 +46,7 @@
 <p>這篇整理我在這三個環境實測跑通的做法：<strong>把「規則正本」與「工具入口」拆開，維持單一事實來源（SSOT）</strong>。不論你是靠雲端硬碟整理檔案的一般 AI 使用者，還是維護多個專案的軟體工程師，都能直接套用。</p>]]>
     </summary>
     <title>多台電腦、多種 AI 工具怎麼共用同一份設定？我的單一事實來源（SSOT）架構</title>
-    <updated>2026-12-04T13:29:18.795Z</updated>
+    <updated>2026-12-08T14:59:09.458Z</updated>
   </entry>
   <entry>
     <author>
@@ -45,15 +63,15 @@
 <p>這篇整理我自己的算法和每年的固定動作。所有範例數字都是<strong>虛構</strong>的，稅率與扣除額用 115 年度（2027 年 5 月申報）的公告金額。</p>]]>
     </summary>
     <title>外商員工的 RSU/ESPP 在台灣怎麼報稅，以及每年 12 月的獲利收割</title>
-    <updated>2026-12-04T13:29:18.795Z</updated>
+    <updated>2026-12-08T14:59:09.457Z</updated>
   </entry>
   <entry>
     <author>
       <name>楊竑昕</name>
     </author>
     <category term="理財" scheme="https://blog.yang-hong-xin.com/categories/%E7%90%86%E8%B2%A1/"/>
-    <category term="報稅" scheme="https://blog.yang-hong-xin.com/tags/%E5%A0%B1%E7%A8%85/"/>
     <category term="AI" scheme="https://blog.yang-hong-xin.com/tags/AI/"/>
+    <category term="報稅" scheme="https://blog.yang-hong-xin.com/tags/%E5%A0%B1%E7%A8%85/"/>
     <id>https://blog.yang-hong-xin.com/precompute-income-tax/</id>
     <link href="https://blog.yang-hong-xin.com/precompute-income-tax/"/>
     <published>2026-11-08T12:00:00.000Z</published>
@@ -63,7 +81,7 @@
 <p>這件事本來很花時間，今年我用 AI 協助整理資料和驗證，文中會在適當的地方說明它幫了什麼。</p>]]>
     </summary>
     <title>11 月就把明年 5 月的所得稅算出來：提前精算的方法</title>
-    <updated>2026-12-04T13:29:18.795Z</updated>
+    <updated>2026-12-08T14:59:09.457Z</updated>
   </entry>
   <entry>
     <author>
@@ -90,7 +108,7 @@
 <p>其實啊，專案剛起步時，我們可以先從基礎的做起，例如這些被 check in 在各個知名 Git Repositories 中的文件</p>]]>
     </summary>
     <title>為你的開源專案加些文件 讓它看起來很專業吧</title>
-    <updated>2026-12-04T13:29:18.793Z</updated>
+    <updated>2026-12-08T14:59:09.455Z</updated>
   </entry>
   <entry>
     <author>
@@ -118,7 +136,7 @@
     <title>
       <![CDATA[Unite Your Angular Coding Style With Teammates By Visual Studio Code & ESLint & Prettier]]>
     </title>
-    <updated>2026-12-04T13:29:18.794Z</updated>
+    <updated>2026-12-08T14:59:09.455Z</updated>
   </entry>
   <entry>
     <author>
@@ -139,15 +157,15 @@
 </ul>]]>
     </summary>
     <title>Use Finite-state Machine to manage state</title>
-    <updated>2026-12-04T13:29:18.794Z</updated>
+    <updated>2026-12-08T14:59:09.455Z</updated>
   </entry>
   <entry>
     <author>
       <name>楊竑昕</name>
     </author>
     <category term="技術文章" scheme="https://blog.yang-hong-xin.com/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/"/>
-    <category term="Windows" scheme="https://blog.yang-hong-xin.com/tags/Windows/"/>
     <category term="終端機" scheme="https://blog.yang-hong-xin.com/tags/%E7%B5%82%E7%AB%AF%E6%A9%9F/"/>
+    <category term="Windows" scheme="https://blog.yang-hong-xin.com/tags/Windows/"/>
     <id>https://blog.yang-hong-xin.com/make-your-powershell-fancy-by-windows-terminal-and-oh-my-posh/</id>
     <link href="https://blog.yang-hong-xin.com/make-your-powershell-fancy-by-windows-terminal-and-oh-my-posh/"/>
     <published>2021-06-27T07:56:42.000Z</published>
@@ -167,7 +185,7 @@
 <p>Maybe only need to takes 15 mins to set everything right.</p>]]>
     </summary>
     <title>Make your PowerShell fancy by Windows Terminal and Oh My Posh</title>
-    <updated>2026-12-04T13:29:18.793Z</updated>
+    <updated>2026-12-08T14:59:09.455Z</updated>
   </entry>
   <entry>
     <author>
@@ -183,15 +201,15 @@
 <p>那或許你可以試試這些開源（或免費）的繪圖軟體，有機會替你省下每個月 1000 元的 Adobe Illustrator 喔！</p>]]>
     </summary>
     <title>代替 Illustrator 的免費繪圖軟體</title>
-    <updated>2026-12-04T13:29:18.785Z</updated>
+    <updated>2026-12-08T14:59:09.446Z</updated>
   </entry>
   <entry>
     <author>
       <name>楊竑昕</name>
     </author>
     <category term="技術文章" scheme="https://blog.yang-hong-xin.com/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/"/>
-    <category term="Docker" scheme="https://blog.yang-hong-xin.com/tags/Docker/"/>
     <category term="macOS" scheme="https://blog.yang-hong-xin.com/tags/macOS/"/>
+    <category term="Docker" scheme="https://blog.yang-hong-xin.com/tags/Docker/"/>
     <id>https://blog.yang-hong-xin.com/install-docker-on-mac/</id>
     <link href="https://blog.yang-hong-xin.com/install-docker-on-mac/"/>
     <published>2020-03-29T15:58:39.000Z</published>
@@ -210,7 +228,7 @@
 <p>當安裝完成後，我們就能在右上角的工具欄看到鯨魚 🐳 icon</p>]]>
     </summary>
     <title>在 Mac 上 安裝 Docker for Mac</title>
-    <updated>2026-12-04T13:29:18.779Z</updated>
+    <updated>2026-12-08T14:59:09.438Z</updated>
   </entry>
   <entry>
     <author>
@@ -231,7 +249,7 @@
 <p>I will use <strong>PostgreSQL</strong> as an example in this article because it is my favorite database.</p>]]>
     </summary>
     <title>Expression Index in RDBMS</title>
-    <updated>2026-12-04T13:29:18.772Z</updated>
+    <updated>2026-12-08T14:59:09.430Z</updated>
   </entry>
   <entry>
     <author>
@@ -249,7 +267,7 @@
 <p>欸，不是，我們快速帶過相同用法的 operators ，然後聊聊有差異的地方，這樣總行了吧</p>]]>
     </summary>
     <title>從 Ruby 到 C# - operators</title>
-    <updated>2026-12-04T13:29:18.776Z</updated>
+    <updated>2026-12-08T14:59:09.435Z</updated>
   </entry>
   <entry>
     <author>
@@ -272,15 +290,15 @@
 </blockquote>]]>
     </summary>
     <title>從 Ruby 到 C#</title>
-    <updated>2026-12-04T13:29:18.778Z</updated>
+    <updated>2026-12-08T14:59:09.437Z</updated>
   </entry>
   <entry>
     <author>
       <name>楊竑昕</name>
     </author>
     <category term="技術文章" scheme="https://blog.yang-hong-xin.com/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/"/>
-    <category term="Windows" scheme="https://blog.yang-hong-xin.com/tags/Windows/"/>
     <category term="終端機" scheme="https://blog.yang-hong-xin.com/tags/%E7%B5%82%E7%AB%AF%E6%A9%9F/"/>
+    <category term="Windows" scheme="https://blog.yang-hong-xin.com/tags/Windows/"/>
     <id>https://blog.yang-hong-xin.com/win10-wsl-combo-terminus-ubuntu-oh-my-zsh-powerlevel10k/</id>
     <link href="https://blog.yang-hong-xin.com/win10-wsl-combo-terminus-ubuntu-oh-my-zsh-powerlevel10k/"/>
     <published>2020-02-16T14:45:52.000Z</published>
@@ -290,15 +308,15 @@
 <img src="/win10-wsl-combo-terminus-ubuntu-oh-my-zsh-powerlevel10k/powerlevel10k.png" class="">]]>
     </summary>
     <title>Win10 WSL combo : Terminus + Ubuntu + Oh My Zsh + Powerlevel10k</title>
-    <updated>2026-12-04T13:29:18.764Z</updated>
+    <updated>2026-12-08T14:59:09.422Z</updated>
   </entry>
   <entry>
     <author>
       <name>楊竑昕</name>
     </author>
     <category term="技術文章" scheme="https://blog.yang-hong-xin.com/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/"/>
-    <category term="Angular" scheme="https://blog.yang-hong-xin.com/tags/Angular/"/>
     <category term="JavaScript" scheme="https://blog.yang-hong-xin.com/tags/JavaScript/"/>
+    <category term="Angular" scheme="https://blog.yang-hong-xin.com/tags/Angular/"/>
     <id>https://blog.yang-hong-xin.com/using-rxjs-this-way-in-angular/</id>
     <link href="https://blog.yang-hong-xin.com/using-rxjs-this-way-in-angular/"/>
     <published>2020-02-10T13:25:06.000Z</published>
@@ -306,7 +324,7 @@
       <![CDATA[<p>本篇只是閱讀原文後的譯文<br>原文出處： <a href="https://blog.strongbrew.io/rxjs-best-practices-in-angular">https://blog.strongbrew.io/rxjs-best-practices-in-angular</a></p>]]>
     </summary>
     <title>在 Angular 中請這樣用 RxJS</title>
-    <updated>2026-12-04T13:29:18.763Z</updated>
+    <updated>2026-12-08T14:59:09.421Z</updated>
   </entry>
   <entry>
     <author>
@@ -325,15 +343,15 @@
 <p>這表示寄件者與實際寄送 email 的網域不同，見 <a href="https://support.google.com/mail/answer/1311182">https://support.google.com/mail/answer/1311182</a></p>]]>
     </summary>
     <title>在 SendGrid 上驗證你的網域</title>
-    <updated>2026-12-04T13:29:18.762Z</updated>
+    <updated>2026-12-08T14:59:09.419Z</updated>
   </entry>
   <entry>
     <author>
       <name>楊竑昕</name>
     </author>
     <category term="技術文章" scheme="https://blog.yang-hong-xin.com/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/"/>
-    <category term="網路" scheme="https://blog.yang-hong-xin.com/tags/%E7%B6%B2%E8%B7%AF/"/>
     <category term="開發工具" scheme="https://blog.yang-hong-xin.com/tags/%E9%96%8B%E7%99%BC%E5%B7%A5%E5%85%B7/"/>
+    <category term="網路" scheme="https://blog.yang-hong-xin.com/tags/%E7%B6%B2%E8%B7%AF/"/>
     <id>https://blog.yang-hong-xin.com/the-most-common-proxy-settings-for-developers/</id>
     <link href="https://blog.yang-hong-xin.com/the-most-common-proxy-settings-for-developers/"/>
     <published>2020-01-25T10:30:00.000Z</published>
@@ -343,15 +361,15 @@
 <p>接下來我們將用 <strong><a href="http://proxy.company.com/">http://proxy.company.com:80</a></strong>  這個  proxy server  為例，示範如何設置其他工具的 proxy。</p>]]>
     </summary>
     <title>Developer 最常用的 Proxy 設定</title>
-    <updated>2026-12-04T13:29:18.761Z</updated>
+    <updated>2026-12-08T14:59:09.419Z</updated>
   </entry>
   <entry>
     <author>
       <name>楊竑昕</name>
     </author>
     <category term="技術文章" scheme="https://blog.yang-hong-xin.com/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/"/>
-    <category term="Rails" scheme="https://blog.yang-hong-xin.com/tags/Rails/"/>
     <category term="HTTPS" scheme="https://blog.yang-hong-xin.com/tags/HTTPS/"/>
+    <category term="Rails" scheme="https://blog.yang-hong-xin.com/tags/Rails/"/>
     <id>https://blog.yang-hong-xin.com/rails-webpacker-https/</id>
     <link href="https://blog.yang-hong-xin.com/rails-webpacker-https/"/>
     <published>2019-10-08T06:49:32.000Z</published>
@@ -360,15 +378,15 @@
 <p>本文原發表於 <a]]>
     </summary>
     <title>Rails Webpacker 的 HTTPS 設定</title>
-    <updated>2026-12-04T13:29:18.757Z</updated>
+    <updated>2026-12-08T14:59:09.414Z</updated>
   </entry>
   <entry>
     <author>
       <name>楊竑昕</name>
     </author>
     <category term="技術文章" scheme="https://blog.yang-hong-xin.com/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/"/>
-    <category term="Rails" scheme="https://blog.yang-hong-xin.com/tags/Rails/"/>
     <category term="HTTPS" scheme="https://blog.yang-hong-xin.com/tags/HTTPS/"/>
+    <category term="Rails" scheme="https://blog.yang-hong-xin.com/tags/Rails/"/>
     <id>https://blog.yang-hong-xin.com/enable-https-in-rails-development/</id>
     <link href="https://blog.yang-hong-xin.com/enable-https-in-rails-development/"/>
     <published>2019-09-24T06:48:15.000Z</published>
@@ -377,7 +395,7 @@
 <p>本文原發表於 <a]]>
     </summary>
     <title>Rails 在開發環境中啟用 HTTPS</title>
-    <updated>2026-12-04T13:29:18.754Z</updated>
+    <updated>2026-12-08T14:59:09.410Z</updated>
   </entry>
   <entry>
     <author>
@@ -393,22 +411,6 @@
 <p>本文原發表於 <a]]>
     </summary>
     <title>My Macbook Pro 13&quot; 2019</title>
-    <updated>2026-12-04T13:29:18.754Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>楊竑昕</name>
-    </author>
-    <category term="技術文章" scheme="https://blog.yang-hong-xin.com/categories/%E6%8A%80%E8%A1%93%E6%96%87%E7%AB%A0/"/>
-    <category term="Windows" scheme="https://blog.yang-hong-xin.com/tags/Windows/"/>
-    <id>https://blog.yang-hong-xin.com/windows-boot-manager-missing-from-boot-menu/</id>
-    <link href="https://blog.yang-hong-xin.com/windows-boot-manager-missing-from-boot-menu/"/>
-    <published>2019-09-13T18:01:48.000Z</published>
-    <summary>
-      <![CDATA[<blockquote>
-<p>本文原發表於 <a]]>
-    </summary>
-    <title>記一次 Boot Menu 找不到 Windows Boot Manager</title>
-    <updated>2026-12-04T13:29:18.757Z</updated>
+    <updated>2026-12-08T14:59:09.411Z</updated>
   </entry>
 </feed>
