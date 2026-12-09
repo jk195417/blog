@@ -39,6 +39,9 @@ index_generator:
 default_category: uncategorized
 category_map: null
 tag_map: null
+# Posts without an explicit `updated:` use their `date`, not file mtime
+# (CI checkout resets mtime, which made every sitemap lastmod the build day).
+updated_option: date
 date_format: YYYY-MM-DD
 time_format: HH:mm:ss
 per_page: 10
